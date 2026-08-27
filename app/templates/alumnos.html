@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Alumnos{% endblock %}
+{% block heading %}Alumnos{% endblock %}
+{% block content %}
+<section class="toolbar">
+  <input id="q" type="search" placeholder="Buscar por nombre" />
+  <select id="curso">
+    <option value="">Todos los cursos</option>
+    {% for c in cursos %}<option>{{ c }}</option>{% endfor %}
+  </select>
+  <button class="btn" id="btn-nuevo">Agregar alumno</button>
+  <a class="btn ghost" href="/api/exportar/alumnos.xlsx">Descargar Excel ordenado</a>
+</section>
+<p class="muted" id="conteo"></p>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th><th>Curso</th><th>Nacimiento</th><th>Próximo</th><th>Calendario</th><th></th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+
+<dialog id="dlg">
+  <form id="form" method="dialog">
+    <h3 id="dlg-title">Agregar alumno</h3>
+    <input type="hidden" name="id" />
+    <label>Nombre completo <input name="nombre" required /></label>
+    <label>Curso
+      <input name="curso" list="cursos" required />
+      <datalist id="cursos">{% for c in cursos %}<option>{{ c }}</option>{% endfor %}</datalist>
+    </label>
+    <label>Fecha de nacimiento <input name="fecha_nacimiento" placeholder="dd-mm-aaaa" /></label>
+    <label class="check"><input type="checkbox" name="en_calendario" checked /> Agregar a Google Calendar</label>
+    <menu>
+      <button type="button" class="btn ghost" id="btn-cancelar">Cancelar</button>
+      <button class="btn" value="save">Guardar</button>
+    </menu>
+  </form>
+</dialog>
+{% endblock %}
+{% block scripts %}
+<script>bootPersonas("alumnos");</script>
+{% endblock %}

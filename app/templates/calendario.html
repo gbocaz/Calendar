@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}Google Calendar{% endblock %}
+{% block heading %}Google Calendar{% endblock %}
+{% block content %}
+<section class="grid-2">
+  <article class="card">
+    <h2>Conexión</h2>
+    {% if google_connected %}
+      <p>Google Calendar está conectado. Los interruptores de cada persona crean o borran el evento anual.</p>
+      <form method="post" action="/oauth/google/salir">
+        <button class="btn ghost">Desconectar cuenta</button>
+      </form>
+    {% elif google_ready %}
+      <p>Hay credenciales de Google, pero todavía falta autorizar la cuenta del colegio.</p>
+      <a class="btn" href="/oauth/google">Conectar Google Calendar</a>
+    {% else %}
+      <p>Todavía no hay claves OAuth. Mientras tanto puedes marcar quién entra o sale y descargar un archivo <code>.ics</code> para importarlo en Google Calendar.</p>
+      <ol class="steps">
+        <li>En Google Cloud crea un proyecto y activa Calendar API.</li>
+        <li>Crea un cliente OAuth de tipo aplicación web.</li>
+        <li>URI de redirección: <code>{{ redirect_uri }}</code></li>
+        <li>Copia <code>GOOGLE_CLIENT_ID</code> y <code>GOOGLE_CLIENT_SECRET</code> al archivo <code>.env</code>.</li>
+      </ol>
+    {% endif %}
+  </article>
+  <article class="card">
+    <h2>Quién está en el calendario</h2>
+    <ul class="stats mini">
+      <li>Alumnos incluidos <b>{{ stats.alumnos_cal }}</b></li>
+      <li>Alumnos fuera <b>{{ stats.alumnos_out }}</b></li>
+      <li>Colaboradores incluidos <b>{{ stats.colabs_cal }}</b></li>
+      <li>Colaboradores fuera <b>{{ stats.colabs_out }}</b></li>
+    </ul>
+    <div class="actions-row wrap">
+      <button class="btn" data-cal="sync">Sincronizar marcados</button>
+      <button class="btn ghost" data-cal="in">Incluir a todos</button>
+      <button class="btn ghost" data-cal="out">Quitar a todos</button>
+    </div>
+  </article>
+</section>
+
+<section class="card">
+  <h2>Descargar para Google Calendar</h2>
+  <p class="muted">El archivo ICS trae un evento anual por persona marcada. En Google Calendar: Configuración → Importar.</p>
+  <div class="actions-row wrap">
+    <a class="btn ghost" href="/api/calendario/ics?kind=todos">ICS completo</a>
+    <a class="btn ghost" href="/api/calendario/ics?kind=alumnos">ICS alumnos</a>
+    <a class="btn ghost" href="/api/calendario/ics?kind=colaboradores">ICS colaboradores</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Actividad reciente</h2>
+  {% if actividad %}
+  <ul class="log">
+    {% for a in actividad %}
+    <li><time>{{ a.created_at.strftime('%d-%m-%Y %H:%M') }}</time> {{ a.message }}</li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">Aún no hay sincronizaciones.</p>
+  {% endif %}
+</section>
+{% endblock %}
+{% block scripts %}
+<script>bootCalendario();</script>
+{% endblock %}

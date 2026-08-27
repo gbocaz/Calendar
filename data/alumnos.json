@@ -1,0 +1,4017 @@
+[
+  {
+    "nombre": "Isaias Joaquin Baeza Gutierrez",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "07-03-2022"
+  },
+  {
+    "nombre": "Sofia Antonia Baeza Mayorga",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "08-06-2021"
+  },
+  {
+    "nombre": "Samantha Anais Baeza Villalobos",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "01-04-2021"
+  },
+  {
+    "nombre": "Vicente Andres Calderon Romero",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "21-01-2022"
+  },
+  {
+    "nombre": "Agustín Alonso Caro Mendoza",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "29-03-2022"
+  },
+  {
+    "nombre": "Antonia Anais Cerda Jara",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "10-06-2021"
+  },
+  {
+    "nombre": "Consuelo Magdalena Del Pilar Ferrada Moncada",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "12-02-2022"
+  },
+  {
+    "nombre": "Ainhoa Antonella Figueroa Cerda",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "14-10-2021"
+  },
+  {
+    "nombre": "Leonor Helena Gonzalez Velozo",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "27-10-2021"
+  },
+  {
+    "nombre": "Santino Alonso Higuera Rosales",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "21-03-2022"
+  },
+  {
+    "nombre": "Paulette Valentina Jeldres Muñoz",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "06-11-2021"
+  },
+  {
+    "nombre": "Monserrath Isabellla Lobos San Martin",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "02-06-2021"
+  },
+  {
+    "nombre": "Lucas Gael Lopez Gonzalez",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "06-12-2021"
+  },
+  {
+    "nombre": "Vicente Francisco Medrano Herrera",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "01-03-2022"
+  },
+  {
+    "nombre": "Diana Anais Montecinos Aguilera",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "04-08-2021"
+  },
+  {
+    "nombre": "Claudia Samanta Ocares Vasquez",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "02-11-2021"
+  },
+  {
+    "nombre": "Vicente Ignacio Palavecino Quijada",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "04-01-2022"
+  },
+  {
+    "nombre": "Tomas Ignacio Ponce Gallegos",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "10-12-2021"
+  },
+  {
+    "nombre": "Facundo Valentin Ravello Solís",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "10-12-2021"
+  },
+  {
+    "nombre": "Luciano Enrique Riquelme Medina",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "15-06-2021"
+  },
+  {
+    "nombre": "Noelia Isidora Ruiz Medina",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "30-08-2021"
+  },
+  {
+    "nombre": "Lia Trinidad Sandoval Rodriguez",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "05-01-2022"
+  },
+  {
+    "nombre": "Dante Gaspar Sandoval Sandoval",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "05-11-2021"
+  },
+  {
+    "nombre": "Lia Antonia Troncoso Espinoza",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "07-06-2021"
+  },
+  {
+    "nombre": "Sebastian David Troncoso Muñoz",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "14-01-2022"
+  },
+  {
+    "nombre": "Lukas Adrian Verdugo Poblete",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "02-01-2022"
+  },
+  {
+    "nombre": "Joaquin Alejandro Vergara Ulloa",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "16-01-2022"
+  },
+  {
+    "nombre": "Kristían Fiorentino Villarroel Poblete",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "23-12-2021"
+  },
+  {
+    "nombre": "Felipe Yañez Riquelme",
+    "curso": "Primer Nivel Transición A",
+    "fecha_nacimiento": "07-12-2021"
+  },
+  {
+    "nombre": "Agustin Alonso Aguilera Chavez",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "26-07-2020"
+  },
+  {
+    "nombre": "Vicente Nahuel Barrera San Martin",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "01-12-2020"
+  },
+  {
+    "nombre": "Lukas Ignacio Castillo Rosales",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "03-10-2020"
+  },
+  {
+    "nombre": "Samael Castro Carreño",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "20-06-2020"
+  },
+  {
+    "nombre": "Rayen Dominga Cerda Reyes",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "26-08-2020"
+  },
+  {
+    "nombre": "Ayleen Sofia Cespedes Ocares",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "16-01-2021"
+  },
+  {
+    "nombre": "Violeta Ignacia Elgueta Toro",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "14-08-2020"
+  },
+  {
+    "nombre": "Santiago Adolfo Fritzer Riquelme",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "28-05-2020"
+  },
+  {
+    "nombre": "Josefa Francisca Garay Rosales",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "14-05-2020"
+  },
+  {
+    "nombre": "Maximiliano Antonio Medina Sepulveda",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "19-12-2020"
+  },
+  {
+    "nombre": "Agustin Alonso Quezada Navarrete",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "06-02-2021"
+  },
+  {
+    "nombre": "Josefa Ignacia Ramirez Cifuentes",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "31-05-2020"
+  },
+  {
+    "nombre": "Almendra Anahí Ramírez Arancibia",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "12-05-2020"
+  },
+  {
+    "nombre": "Sofia Sayen Reyes Rivas",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "21-09-2020"
+  },
+  {
+    "nombre": "Julieta Amaral Riquelme Troncoso",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "30-12-2020"
+  },
+  {
+    "nombre": "Mateo Elías Riveros Cortés",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "12-05-2020"
+  },
+  {
+    "nombre": "Josefa Soledad Roa Baeza",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "27-09-2020"
+  },
+  {
+    "nombre": "Julieta Esperanza Salazar Beiro",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "12-04-2020"
+  },
+  {
+    "nombre": "Pedro Angel Soto Fuentes",
+    "curso": "Segundo Nivel Transición A",
+    "fecha_nacimiento": "07-08-2020"
+  },
+  {
+    "nombre": "Sofia Valentina Aedo Troncoso",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "17-10-2020"
+  },
+  {
+    "nombre": "Luisa Agustina Arenas Veloso",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "13-01-2021"
+  },
+  {
+    "nombre": "Simón Esteban Castillo Venegas",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "14-11-2021"
+  },
+  {
+    "nombre": "Joaquin Alexis Cisternas San Martín",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "15-08-2020"
+  },
+  {
+    "nombre": "Mateo Angel Costa Hernandez",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "20-09-2020"
+  },
+  {
+    "nombre": "Cattaleya Emilia Diaz Gonzalez",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "21-03-2021"
+  },
+  {
+    "nombre": "Agustin Emiliano Figueroa Cardenas",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "05-08-2020"
+  },
+  {
+    "nombre": "Renata Belen Gonzalez Carrasco",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "10-04-2020"
+  },
+  {
+    "nombre": "Emilio Alfonso González Ponce",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "27-07-2020"
+  },
+  {
+    "nombre": "Benjamin Andres Gutierrez Gutierrez",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "26-01-2021"
+  },
+  {
+    "nombre": "Salvador Agustin Lizana Urra",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "16-11-2020"
+  },
+  {
+    "nombre": "Josefa Paz Martinez Gonzalez",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "29-10-2020"
+  },
+  {
+    "nombre": "Ignacia Paz Mora Contreras",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "25-08-2020"
+  },
+  {
+    "nombre": "Román Eduardo Pinochet Gingins",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "10-03-2021"
+  },
+  {
+    "nombre": "Arleth Anais Riffo Mamami",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "26-08-2020"
+  },
+  {
+    "nombre": "Aylin Shaddai Riffo Mamani",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "26-08-2020"
+  },
+  {
+    "nombre": "Sayen Ignacia Riquelme Baeza",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "10-09-2020"
+  },
+  {
+    "nombre": "Maximo Leon Alejandro Rivas Muñoz",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "28-05-2020"
+  },
+  {
+    "nombre": "Mateo Hernan Salazar Vallejos",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "17-04-2020"
+  },
+  {
+    "nombre": "Emiliano Ignacio Silva Suazo",
+    "curso": "Segundo Nivel Transición B",
+    "fecha_nacimiento": "07-06-2020"
+  },
+  {
+    "nombre": "Agustina Emilia Aguilera Barrientos",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "22-01-2020"
+  },
+  {
+    "nombre": "Josefa Antonia Azocar Seguel",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "28-12-2019"
+  },
+  {
+    "nombre": "Agustin Alonso Baeza Navarrete",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "22-02-2020"
+  },
+  {
+    "nombre": "Santiago Jose Cabrera Parraguez",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "03-04-2019"
+  },
+  {
+    "nombre": "Isidora Trinidad Concha Ruz",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "18-07-2019"
+  },
+  {
+    "nombre": "Mia Antonella Flores Landeros",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "30-04-2019"
+  },
+  {
+    "nombre": "Mateo Augusto Flores Lara",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "12-04-2019"
+  },
+  {
+    "nombre": "Isabella Pascal Garay Arias",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "27-12-2019"
+  },
+  {
+    "nombre": "Alonso Alejandro Garrido Leiva",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "08-03-2020"
+  },
+  {
+    "nombre": "Juan Eduardo Guajardo Nova",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "12-02-2020"
+  },
+  {
+    "nombre": "Sofia Aylin Gutierrez Acuña",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "04-07-2019"
+  },
+  {
+    "nombre": "Alice Isabella Ibañez Escobar",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "19-03-2020"
+  },
+  {
+    "nombre": "Emiliano Ignacio Lobos San Martín",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "29-07-2019"
+  },
+  {
+    "nombre": "Sofia Albiazul Lopez Uribe",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "07-12-2019"
+  },
+  {
+    "nombre": "Luciana Ignacia Navarrete Ramos",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "24-04-2019"
+  },
+  {
+    "nombre": "Catalina Ignacia Ovalle Mena",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "24-04-2019"
+  },
+  {
+    "nombre": "Alondra del Carmen Palacios Reyes",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "26-02-2019"
+  },
+  {
+    "nombre": "Millaray A melia Reyes Roa",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "28-11-2019"
+  },
+  {
+    "nombre": "Agustina Isidora Roa San Martin",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "30-01-2020"
+  },
+  {
+    "nombre": "Julian Ignacio Sandoval Venegas",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "07-05-2019"
+  },
+  {
+    "nombre": "Alondra Dennise Torres Muñoz",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "13-06-2019"
+  },
+  {
+    "nombre": "Alondra Antonia Torres Sandoval",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "26-06-2019"
+  },
+  {
+    "nombre": "Santiago Ivan Villablanca Baeza",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "29-01-2020"
+  },
+  {
+    "nombre": "Alonso Giovanni Zamora Castro",
+    "curso": "1º Básico A",
+    "fecha_nacimiento": "21-06-2019"
+  },
+  {
+    "nombre": "Matteo Alfonso Cea Pavez",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "20-04-2019"
+  },
+  {
+    "nombre": "Josefa Beatriz Cereceda Campos",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "06-12-2019"
+  },
+  {
+    "nombre": "Amalia Fernanda Espinoza Cereceda",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "07-06-2019"
+  },
+  {
+    "nombre": "Antonio Rafael Figueroa Figueroa",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "13-09-2019"
+  },
+  {
+    "nombre": "Lucas Alberto Flores Sandoval",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "03-07-2019"
+  },
+  {
+    "nombre": "Evan Agustin Fuentes Lagos",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "24-02-2020"
+  },
+  {
+    "nombre": "Pascal Antonella Gana Herdocio",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "26-07-2019"
+  },
+  {
+    "nombre": "Trinidad Pascal Garay Osorio",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "17-02-2020"
+  },
+  {
+    "nombre": "Lisandro Estefano Uriel González Ibarra",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "22-10-2019"
+  },
+  {
+    "nombre": "Sophie Antonella Herrera Ponce",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "02-11-2019"
+  },
+  {
+    "nombre": "Facundo Antonio Lara Vidal",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "19-02-2020"
+  },
+  {
+    "nombre": "Lissete Antonia Lema Avilez",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "10-12-2019"
+  },
+  {
+    "nombre": "Martín Alonso Márquez Jara",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "18-02-2020"
+  },
+  {
+    "nombre": "Addis Antonia Medina Monsalves",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "12-05-2019"
+  },
+  {
+    "nombre": "Catalina Amada Oviedo Gonzalez",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "30-08-2019"
+  },
+  {
+    "nombre": "Mailen Aurora Pino Zapata",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "16-09-2019"
+  },
+  {
+    "nombre": "Gabriel Alejandro Roa Lagos",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "25-06-2019"
+  },
+  {
+    "nombre": "Isabella Sophia Ruiz Garay",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "14-09-2019"
+  },
+  {
+    "nombre": "Julieta Antonia Irene Sandoval Riffo",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "17-09-2019"
+  },
+  {
+    "nombre": "Antonella Nohemi San Martin Solis",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "10-10-2019"
+  },
+  {
+    "nombre": "Aaron Andres Sepulveda Troncoso",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "09-02-2020"
+  },
+  {
+    "nombre": "Jose Mariano Tapia Alvarado",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "22-06-2019"
+  },
+  {
+    "nombre": "Javier Ignacio Vergara Osorio",
+    "curso": "1º Básico B",
+    "fecha_nacimiento": "17-09-2019"
+  },
+  {
+    "nombre": "Maytte Tideth Acuña Bustos",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "12-08-2018"
+  },
+  {
+    "nombre": "Antonella Denisse Aedo Troncoso",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "25-08-2018"
+  },
+  {
+    "nombre": "Antonella Anahis Anabalon Barrera",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "14-09-2018"
+  },
+  {
+    "nombre": "Manuel Nicolas Antonio Arias Solis",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "16-07-2018"
+  },
+  {
+    "nombre": "Mateo Benjamin Bravo Rivas",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "20-09-2018"
+  },
+  {
+    "nombre": "Analy Holy Bustamante Rojas",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "26-01-2019"
+  },
+  {
+    "nombre": "Alicia Soledad Castillo Venegas",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "23-01-2019"
+  },
+  {
+    "nombre": "Stephanie  Anais Cerda Aedo",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "11-07-2018"
+  },
+  {
+    "nombre": "Catalina Ignacia Flores Contreras",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "14-03-2019"
+  },
+  {
+    "nombre": "Mateo Felipe Flores Martinez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "12-02-2019"
+  },
+  {
+    "nombre": "Matilde Ignacia Gatica Martínez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "19-03-2019"
+  },
+  {
+    "nombre": "Misael  Eduardo Gonzalez Alvarez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "28-04-2018"
+  },
+  {
+    "nombre": "Maite Antonella Gonzalez Rodriguez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "22-05-2018"
+  },
+  {
+    "nombre": "Wilson Javier Gutierrez Gutierrez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "29-09-2018"
+  },
+  {
+    "nombre": "Dominga Celeste Hinojosa Jara",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "16-07-2018"
+  },
+  {
+    "nombre": "Baltazar Emiliano Madero Reyes",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "15-01-2019"
+  },
+  {
+    "nombre": "Antonella Ignacia Morales Martinez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "05-10-2018"
+  },
+  {
+    "nombre": "Marianne Alexandra Morales Solis",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "16-04-2018"
+  },
+  {
+    "nombre": "Milianette  Isabella Morales Solis",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "16-04-2018"
+  },
+  {
+    "nombre": "Constanza Magaly Pedreros Burgos",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "30-07-2018"
+  },
+  {
+    "nombre": "Grace Francisca Riquelme Baeza",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "30-08-2018"
+  },
+  {
+    "nombre": "Victoria Ailen Rivas Toro",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "10-07-2018"
+  },
+  {
+    "nombre": "Agustin Antonio Sandoval Vizcarra",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "07-04-2018"
+  },
+  {
+    "nombre": "Stephanie Andrea Sepulveda Acuña",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "21-02-2019"
+  },
+  {
+    "nombre": "Josefa Elizabeth Soto Cea",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "14-11-2018"
+  },
+  {
+    "nombre": "Emiliano Nain Venegas Vasquez",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "03-08-2018"
+  },
+  {
+    "nombre": "Julieta Ignacia Zapata Muñoz",
+    "curso": "2º Básico A",
+    "fecha_nacimiento": "09-01-2019"
+  },
+  {
+    "nombre": "Fernanda Isidora Aedo Chavarria",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "08-03-2019"
+  },
+  {
+    "nombre": "Emilia Trinidad Aedo Muñoz",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "09-02-2019"
+  },
+  {
+    "nombre": "Rafael Ignacio Alcarruz Rivas",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "06-09-2018"
+  },
+  {
+    "nombre": "Agustin Alonso Amestica Fuentes",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "02-06-2018"
+  },
+  {
+    "nombre": "Sofia Anais Araneda Castro",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "21-11-2018"
+  },
+  {
+    "nombre": "Sarahi Xiomara Balladares Velasquez",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "27-11-2018"
+  },
+  {
+    "nombre": "Mayte Emilia Bustamante Ponce",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "11-01-2019"
+  },
+  {
+    "nombre": "Pablo Andres Chandia Baeza",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "25-06-2018"
+  },
+  {
+    "nombre": "Nahuel Alexander Chandia Millacheo",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "11-11-2018"
+  },
+  {
+    "nombre": "Trinidad Isidora Espinoza Zapata",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "21-10-2018"
+  },
+  {
+    "nombre": "Cconstanza Pascale Jofre Saez",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "28-03-2019"
+  },
+  {
+    "nombre": "Cristobal Ciro Jorge Sandoval",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "03-05-2018"
+  },
+  {
+    "nombre": "Karen Rocio Martinez Gutierrez",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "06-03-2019"
+  },
+  {
+    "nombre": "Carlos Antonio Molina Godoy",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "19-10-2018"
+  },
+  {
+    "nombre": "Joaquin Alejandro Perez Rodriguez",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "19-10-2018"
+  },
+  {
+    "nombre": "Amelia Anais Pizarro Pimentel",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "31-10-2018"
+  },
+  {
+    "nombre": "Valentina Antonia Ponce Becerra",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "10-11-2018"
+  },
+  {
+    "nombre": "Julian Ignacio Ramiroz Lagos",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "14-03-2019"
+  },
+  {
+    "nombre": "Maitte Isidora Rodriguez Oñate",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "29-11-2018"
+  },
+  {
+    "nombre": "Maria Gracia Sandoval Sandoval",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "13-01-2019"
+  },
+  {
+    "nombre": "Mateo Antonio Sandoval Sandoval",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "13-01-2019"
+  },
+  {
+    "nombre": "Josefa Ignacia Sanhueza Aedo",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "29-10-2018"
+  },
+  {
+    "nombre": "Felipe Emilio San Martin Saez",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "21-08-2018"
+  },
+  {
+    "nombre": "Antonella Arelis Vasquez Fuentealba",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "14-05-2018"
+  },
+  {
+    "nombre": "Emilia Antonia Vasquez Pedraza",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "23-10-2018"
+  },
+  {
+    "nombre": "Elizabeth Javiera Villablanca Contreras",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "19-05-2018"
+  },
+  {
+    "nombre": "Lucas Mateo Villareal Melgarejo",
+    "curso": "2º Básico B",
+    "fecha_nacimiento": "03-08-2018"
+  },
+  {
+    "nombre": "Denisse Aileen Aedo Montero",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "07-05-2017"
+  },
+  {
+    "nombre": "Josefa Antonella Badilla Zapata",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "10-11-2017"
+  },
+  {
+    "nombre": "Emilia Carolina Bascuñán Riquelme",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "26-06-2017"
+  },
+  {
+    "nombre": "Jazlyn Amaral Bustamante San Martín",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "22-09-2017"
+  },
+  {
+    "nombre": "Mayte Ignacia Campos García",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "28-03-2018"
+  },
+  {
+    "nombre": "Monserrat Celeste Caro Cabrera",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "30-06-2017"
+  },
+  {
+    "nombre": "Estefania Ignacia Cea Roa",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "19-07-2017"
+  },
+  {
+    "nombre": "Luciano Alonso Chávez Muñoz",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "15-10-2017"
+  },
+  {
+    "nombre": "Colomba Ignacia Concha Castillo",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "07-06-2017"
+  },
+  {
+    "nombre": "Emilia Isidora Flores Pérez",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "12-06-2017"
+  },
+  {
+    "nombre": "Antonella Ignacia Inostroza Muñoz",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "13-07-2017"
+  },
+  {
+    "nombre": "Antonella Paz Méndez Merino",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "24-06-2017"
+  },
+  {
+    "nombre": "Constanza Dominique Mondaca Álvarez",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "08-06-2017"
+  },
+  {
+    "nombre": "Monier Monier Martina",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "03-09-2017"
+  },
+  {
+    "nombre": "Julián Andrés Olivares Villablanca",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "19-05-2017"
+  },
+  {
+    "nombre": "Francisco Javier Orias Baeza",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "12-11-2017"
+  },
+  {
+    "nombre": "Alexandra Isabel Palma Rosales",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "27-03-2018"
+  },
+  {
+    "nombre": "Martín Alonso Parra Orellana",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "30-12-2017"
+  },
+  {
+    "nombre": "Martina Ignacia Ponce Gallegos",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "15-02-2018"
+  },
+  {
+    "nombre": "Bruno Estiven Riquelme Villablanca",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "02-03-2018"
+  },
+  {
+    "nombre": "Julieta Trinidad Rivas Sandoval",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "02-10-2017"
+  },
+  {
+    "nombre": "Juan José Salazar Riquelme",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "06-09-2017"
+  },
+  {
+    "nombre": "Emely Estefania Sandoval Arriagada",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "07-08-2017"
+  },
+  {
+    "nombre": "Felipe Ignacio San Martín Cea",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "22-01-2018"
+  },
+  {
+    "nombre": "Joaquin Ignacio Vera Navarrete",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "25-11-2017"
+  },
+  {
+    "nombre": "Gaspar Ignacio Zapata Cortés",
+    "curso": "3º Básico A",
+    "fecha_nacimiento": "24-08-2017"
+  },
+  {
+    "nombre": "Maximiliano Ignacio Acuña Ramirez",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "28-12-2017"
+  },
+  {
+    "nombre": "Adrián Misael Aedo Navarrete",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "26-03-2018"
+  },
+  {
+    "nombre": "Danneth Antonella Albarrán Núñez",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "07-07-2017"
+  },
+  {
+    "nombre": "Benjamín Serli Almonacid Chandía",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "31-05-2017"
+  },
+  {
+    "nombre": "Javier Ignacio Carrasco Godoy",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "20-08-2017"
+  },
+  {
+    "nombre": "Miguel León Chávez Riquelme",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "31-01-2018"
+  },
+  {
+    "nombre": "Vicente Ignacio Contreras Neira",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "11-07-2017"
+  },
+  {
+    "nombre": "Dominga Elisa Contreras Reyes",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "21-11-2017"
+  },
+  {
+    "nombre": "Amparo Sofía Gatica Martínez",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "10-08-2017"
+  },
+  {
+    "nombre": "Agustín Alfonso Jeldres Moraga",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "24-11-2017"
+  },
+  {
+    "nombre": "Juan Ignacio Jofré Sáez",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "19-02-2018"
+  },
+  {
+    "nombre": "Florencia Agustina López Uribe",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "24-07-2017"
+  },
+  {
+    "nombre": "Sebastían Alonso Moraga Arias",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "14-08-2017"
+  },
+  {
+    "nombre": "Emilia Florencia Muñoz Pinto",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "10-11-2017"
+  },
+  {
+    "nombre": "Renata Ignacia Pinto Rodriguez",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "31-08-2017"
+  },
+  {
+    "nombre": "Pablo Ignacio Roman Saez",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "29-03-2018"
+  },
+  {
+    "nombre": "Lucas Alexander San Martín Valle",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "23-08-2017"
+  },
+  {
+    "nombre": "Michelle Ignacia Santibáñez Sandoval",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "29-05-2017"
+  },
+  {
+    "nombre": "Guillermo Alejandro Sepulveda Oyarce",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "21-03-2018"
+  },
+  {
+    "nombre": "Ignacia Alejandra Tobar Poblete",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "18-10-2017"
+  },
+  {
+    "nombre": "Antonella Rafaela Vásquez Higuera",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "15-12-2017"
+  },
+  {
+    "nombre": "Héctor Roberto Vilches Vera",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "10-11-2017"
+  },
+  {
+    "nombre": "Mateo Nicolás Villablanca Saéz",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "27-02-2018"
+  },
+  {
+    "nombre": "Leandro Alfonso Zapata Monsalves",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "12-05-2017"
+  },
+  {
+    "nombre": "Benjamín Orlando Zúñiga Inostroza",
+    "curso": "3º Básico B",
+    "fecha_nacimiento": "02-02-2018"
+  },
+  {
+    "nombre": "Pascual José Aedo Cisterna",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "13-12-2016"
+  },
+  {
+    "nombre": "Isidora Alejandra Aedo Morales",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "03-06-2016"
+  },
+  {
+    "nombre": "Joaquín Alejandro Álvarez Álvarez",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "29-03-2017"
+  },
+  {
+    "nombre": "Angel Emilio Baeza Zapata",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "28-09-2016"
+  },
+  {
+    "nombre": "Borja Ignacio Barrera Riquelme",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "13-01-2017"
+  },
+  {
+    "nombre": "Maite Paz Carrasco Navarrete",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "16-06-2016"
+  },
+  {
+    "nombre": "Estefanía Andrea Castro Daza",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "30-03-2017"
+  },
+  {
+    "nombre": "Maite Almendra Cerda Villablanca",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "20-07-2016"
+  },
+  {
+    "nombre": "Victor Alonso Cereceda Panchilla",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "20-10-2016"
+  },
+  {
+    "nombre": "Martina Del Carmen Cifuentes Baeza",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "08-04-2016"
+  },
+  {
+    "nombre": "Estefani Escarlet Conejeros Gasmuri",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "22-09-2016"
+  },
+  {
+    "nombre": "Angeles Pasckal Jara Herrera",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "26-12-2016"
+  },
+  {
+    "nombre": "Soledad Amelia Jara Salazar",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "04-10-2016"
+  },
+  {
+    "nombre": "Maximiliano Andrés Lagos Candia",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "13-11-2016"
+  },
+  {
+    "nombre": "Eduardo Alonso Lagos Navarrete",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "16-08-2016"
+  },
+  {
+    "nombre": "Victor Alejandro Ignacio Navarrete Romero",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "01-06-2016"
+  },
+  {
+    "nombre": "Alonso León Pavez Sepúlveda",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "29-03-2017"
+  },
+  {
+    "nombre": "Alexis Ignacio Pino Riquelme",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "17-08-2016"
+  },
+  {
+    "nombre": "José Tomás Ponce Becerra",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "03-05-2016"
+  },
+  {
+    "nombre": "Antonella Anadis Quezada Navarrete",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "21-11-2016"
+  },
+  {
+    "nombre": "Mariette Valentina Romero Soto",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "23-03-2017"
+  },
+  {
+    "nombre": "Pablo Joaquin Andres Salazar Ortiz",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "12-08-2016"
+  },
+  {
+    "nombre": "Juan Esteban Sandoval Sepúlveda",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "03-06-2016"
+  },
+  {
+    "nombre": "Jasna Antonia Sandoval Zúñiga",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "13-01-2017"
+  },
+  {
+    "nombre": "Lucas Andrés Troncoso Puentes",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "12-01-2017"
+  },
+  {
+    "nombre": "Maithe Alejandra Venegas Morales",
+    "curso": "4º Básico A",
+    "fecha_nacimiento": "28-05-2016"
+  },
+  {
+    "nombre": "Julieta Constanza Contreras Saavedra",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "30-06-2016"
+  },
+  {
+    "nombre": "Franco Essay Cruz Gutierrez",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "08-08-2016"
+  },
+  {
+    "nombre": "Sofía Ignacia Echeverría Barrios",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "31-12-2016"
+  },
+  {
+    "nombre": "Cristóbal Ignacio Gatica Tobar",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "18-07-2016"
+  },
+  {
+    "nombre": "Maite Elena González Álvarez",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "26-09-2016"
+  },
+  {
+    "nombre": "Isaac Josué Guerra Vaccaro",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "24-09-2016"
+  },
+  {
+    "nombre": "Javiera Antonella Paz Jara Ruiz",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "15-05-2016"
+  },
+  {
+    "nombre": "Trinidad Nicol Lagos Ávila",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "13-10-2016"
+  },
+  {
+    "nombre": "Alonso Ignacio Lara Vidal",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "21-05-2016"
+  },
+  {
+    "nombre": "Maite Aylen Miranda Badilla",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "19-09-2016"
+  },
+  {
+    "nombre": "Benjamin Ignacio Monsalve Pardo",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "15-02-2017"
+  },
+  {
+    "nombre": "Thomas Ignacio Palma Muñoz",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "20-07-2016"
+  },
+  {
+    "nombre": "Sebastián Ricardo Rivera Salazar",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "02-08-2016"
+  },
+  {
+    "nombre": "Renato Javier Saavedra Benavides",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "16-06-2016"
+  },
+  {
+    "nombre": "Rocío Esperanza Saavedra Morales",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "25-06-2016"
+  },
+  {
+    "nombre": "Alonso Ignacio Salamanca Fuenzalida",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "14-04-2016"
+  },
+  {
+    "nombre": "Daniel Andrés Ricardo Salgado Rodriguez",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "24-08-2016"
+  },
+  {
+    "nombre": "Ashley Melody Sandoval Mamani",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "16-08-2016"
+  },
+  {
+    "nombre": "Martín Ignacio Sandoval Sandoval",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "03-10-2016"
+  },
+  {
+    "nombre": "Ignacio Antonio Sepúlveda Acuña",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "10-03-2022"
+  },
+  {
+    "nombre": "Isabella Anahis Toledo Palma",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "25-09-2016"
+  },
+  {
+    "nombre": "Luciana Mabel Vásquez Pérez",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "03-04-2016"
+  },
+  {
+    "nombre": "Alicia Jeannette Véliz Ruz",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "02-03-2017"
+  },
+  {
+    "nombre": "Isabella Alejandra Vergara Morales",
+    "curso": "4º Básico B",
+    "fecha_nacimiento": "01-09-2016"
+  },
+  {
+    "nombre": "Nicolás Lorenzo Aedo Morales",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "09-12-2015"
+  },
+  {
+    "nombre": "Bastián Alejandro Alarcón Jara",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "08-12-2015"
+  },
+  {
+    "nombre": "Rocío Catalina Álvarez Álvarez",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "13-05-2015"
+  },
+  {
+    "nombre": "Jocsán Daniel Améstica Medrano",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "14-04-2015"
+  },
+  {
+    "nombre": "Allison Paz Andrade Rivas",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "25-04-2015"
+  },
+  {
+    "nombre": "Agustina Antonella Ayala Flores",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "07-07-2015"
+  },
+  {
+    "nombre": "Katniss Juliette Balladares Velasquez",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "27-03-2016"
+  },
+  {
+    "nombre": "Montserrat Anahí Canto Zapata",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "18-12-2015"
+  },
+  {
+    "nombre": "Lucy Castro Carreño",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "09-01-2016"
+  },
+  {
+    "nombre": "Estefanía Escarlet Contreras Chávez",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "24-06-2015"
+  },
+  {
+    "nombre": "José Tomás Ignacio Fernández Sandoval",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "25-10-2015"
+  },
+  {
+    "nombre": "krishna Javiera Fuenzalida Canales",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "30-07-2015"
+  },
+  {
+    "nombre": "Felipe Eduardo Guajardo Nova",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "04-09-2015"
+  },
+  {
+    "nombre": "Iann Alfonso Gutierrez Romero",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "09-02-2016"
+  },
+  {
+    "nombre": "Monserrat Elizabeth Gutiérrez Troncoso",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "23-02-2016"
+  },
+  {
+    "nombre": "Danae Isidora Hermosilla Jara",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "12-01-2016"
+  },
+  {
+    "nombre": "Manuel Efreín Lagos Aedo",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "04-02-2016"
+  },
+  {
+    "nombre": "Aylen Alicia Machuca Seguel",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "15-01-2016"
+  },
+  {
+    "nombre": "Aslhey Juliett Molina Ortega",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "20-08-2015"
+  },
+  {
+    "nombre": "Constanza Belén Otárola Tejeda",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "12-11-2015"
+  },
+  {
+    "nombre": "Gabriela Elizabeth Segura Villablanca",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "16-03-2016"
+  },
+  {
+    "nombre": "Alexandra Ignacia Sepúlveda Troncoso",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "29-10-2015"
+  },
+  {
+    "nombre": "Agustín Ignacio Solís Contreras",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "17-06-2015"
+  },
+  {
+    "nombre": "Ashley Evelyn Soto Cea",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "14-06-2015"
+  },
+  {
+    "nombre": "Denisse Emilette Spielmann Horta",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "12-07-2015"
+  },
+  {
+    "nombre": "Matilda Isidora Uribe Cereceda",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "29-07-2015"
+  },
+  {
+    "nombre": "Javiera Ignacia Vera Gutiérrez",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "22-04-2015"
+  },
+  {
+    "nombre": "Felipe Alonso Villablanca Contreras",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "24-09-2015"
+  },
+  {
+    "nombre": "Maite Ignacia Zamorano Garrido",
+    "curso": "5º Básico A",
+    "fecha_nacimiento": "03-03-2016"
+  },
+  {
+    "nombre": "Francisco Javier Aedo Chavarría",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "09-02-2016"
+  },
+  {
+    "nombre": "Tiara Sofia Albornoz Silva",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "25-06-2015"
+  },
+  {
+    "nombre": "Tomás Alfonso Barrera San Martín",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "21-12-2015"
+  },
+  {
+    "nombre": "Maximus Leonardo Cancino Valle",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "26-05-2015"
+  },
+  {
+    "nombre": "Yazmin Scarleth Cea Rivas",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "08-03-2016"
+  },
+  {
+    "nombre": "Nathaniel Francisco Díaz Sepúlveda",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "30-06-2015"
+  },
+  {
+    "nombre": "Cristóbal Andrés Donoso Ibarra",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "01-07-2015"
+  },
+  {
+    "nombre": "Sergio Ignacio Garrido Leiva",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "21-01-2016"
+  },
+  {
+    "nombre": "Antonia Isabel Gutiérrez Morales",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "12-12-2015"
+  },
+  {
+    "nombre": "Álvaro Tomás Isaí Molina Valenzuela",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "07-07-2015"
+  },
+  {
+    "nombre": "David Jesús Mondaca Álvarez",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "25-04-2015"
+  },
+  {
+    "nombre": "Vicente Andrés Morales Pinilla",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "01-09-2015"
+  },
+  {
+    "nombre": "Dylan Antonio Muñoz Garrido",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "22-05-2015"
+  },
+  {
+    "nombre": "Monserrat Alejandra Muñoz Jara",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "26-08-2015"
+  },
+  {
+    "nombre": "Anthonella Pascal Palma Tapia",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "14-10-2015"
+  },
+  {
+    "nombre": "Sebastián Isaac Pinilla Paquien",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "18-02-2016"
+  },
+  {
+    "nombre": "Aylin Daymara Reyes Mora",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "07-12-2015"
+  },
+  {
+    "nombre": "Sabrina Antonia Riquelme Henriquez",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "18-01-2016"
+  },
+  {
+    "nombre": "Aynara Antonia Rivas Rivas",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "23-09-2015"
+  },
+  {
+    "nombre": "Agustín Adolfo Rodríguez Sáez",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "17-02-2016"
+  },
+  {
+    "nombre": "Antonella Trinidad Rosales Sandoval",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "28-10-2015"
+  },
+  {
+    "nombre": "Agustin Alonso Ruiz Llanos",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "23-09-2015"
+  },
+  {
+    "nombre": "Rocío Alejandra Sáez Baeza",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "11-05-2015"
+  },
+  {
+    "nombre": "Dania Antonela Sandoval Villablanca",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "21-04-2015"
+  },
+  {
+    "nombre": "Julieta Isidora Sepúlveda Henríquez",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "23-01-2016"
+  },
+  {
+    "nombre": "Emanuel Cristóbal Soto Garay",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "20-03-2016"
+  },
+  {
+    "nombre": "Agustina Esperanza Troncoso Jaque",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "25-02-2016"
+  },
+  {
+    "nombre": "Vicente Edmundo Venegas Gutíerrez",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "29-07-2015"
+  },
+  {
+    "nombre": "Antonella Pascalle Vidal Sepúlveda",
+    "curso": "5º Básico B",
+    "fecha_nacimiento": "05-06-2015"
+  },
+  {
+    "nombre": "Kirilliana Aguayo Veretennikova",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "11-01-2015"
+  },
+  {
+    "nombre": "María Fernanda Araneda Castro",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "05-09-2014"
+  },
+  {
+    "nombre": "Josue Isaias Arias Cisternas",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "07-10-2014"
+  },
+  {
+    "nombre": "Bárbara Antonella Chandía Baeza",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "06-07-2014"
+  },
+  {
+    "nombre": "José Tomás Chávez Muñoz",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "13-10-2014"
+  },
+  {
+    "nombre": "Julián Amaro Contreras Bascuñán",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "16-09-2014"
+  },
+  {
+    "nombre": "Felipe Ignacio Contreras Salazar",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "13-10-2014"
+  },
+  {
+    "nombre": "Benjamín Esteban Del Valle Cerda",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "22-08-2014"
+  },
+  {
+    "nombre": "Agustin Ignacio Franco Navarrete",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "03-10-2014"
+  },
+  {
+    "nombre": "Ignacia Antonia Godoy Quezada",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "06-12-2014"
+  },
+  {
+    "nombre": "Maily Sthephanny Guerrero Santibáñez",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "18-10-2014"
+  },
+  {
+    "nombre": "Isidora Ignacia Gutiérrez Gutiérrez",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "11-03-2015"
+  },
+  {
+    "nombre": "Martín Maurisio Herrera Ponce",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "28-04-2014"
+  },
+  {
+    "nombre": "Agustín Ignacio Lagos Oyarzun",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "10-11-2014"
+  },
+  {
+    "nombre": "Ximena Alexandra Martínez Lagos",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "31-12-2014"
+  },
+  {
+    "nombre": "Renata Elena Matamala González",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "07-09-2014"
+  },
+  {
+    "nombre": "Ignacia del Rosario Navarrete Salazar",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "30-05-2014"
+  },
+  {
+    "nombre": "Misael Benjamín Osorio Cancino",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "10-09-2014"
+  },
+  {
+    "nombre": "Luis Gastón Oyarce Cerna",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "26-09-2014"
+  },
+  {
+    "nombre": "Florencia Antonia Páez Madariaga",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "06-09-2014"
+  },
+  {
+    "nombre": "Josue Baruc Pérez Ortiz",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "22-10-2014"
+  },
+  {
+    "nombre": "Gonzalo Adolfo Poblete Riquelme",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "15-01-2015"
+  },
+  {
+    "nombre": "Daniela Aracely Ponce Cea",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "15-10-2014"
+  },
+  {
+    "nombre": "Santiago Exequiel Romero Saldías",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "26-12-2014"
+  },
+  {
+    "nombre": "Carolina Susana Ruiz Reyes",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "08-05-2014"
+  },
+  {
+    "nombre": "Diego Ignacio Saldías Garrido",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "11-05-2014"
+  },
+  {
+    "nombre": "Amanda Trinidad Sandoval Aedo",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "20-02-2015"
+  },
+  {
+    "nombre": "Juaquin Alfonso Sandoval Faúndez",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "01-09-2014"
+  },
+  {
+    "nombre": "Mathias Agustín San Martín Cortés",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "25-02-2015"
+  },
+  {
+    "nombre": "Pia Dominique Sepulveda Gutiérrez",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "04-12-2014"
+  },
+  {
+    "nombre": "Daniel Alonso Silva Reyes",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "29-09-2014"
+  },
+  {
+    "nombre": "Fernanda Antonia Troncoso Ramiroz",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "02-09-2014"
+  },
+  {
+    "nombre": "Ignacio Alexis Vargas Sandoval",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "03-09-2014"
+  },
+  {
+    "nombre": "Paloma Aracely Vega Sandoval",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "16-04-2014"
+  },
+  {
+    "nombre": "Lía Constanza Vilugrón Villablanca",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "23-07-2014"
+  },
+  {
+    "nombre": "Violeta Carolina Vilugrón Villablanca",
+    "curso": "6º Básico A",
+    "fecha_nacimiento": "23-07-2014"
+  },
+  {
+    "nombre": "Kamila Constanza Baeza Muñoz",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "25-08-2014"
+  },
+  {
+    "nombre": "Cristóbal Hernán Campos García",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "25-08-2014"
+  },
+  {
+    "nombre": "Ashley Denisse Cisternas San Martín",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "30-03-2015"
+  },
+  {
+    "nombre": "Agustín Alonso Contreras Neira",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "19-01-2015"
+  },
+  {
+    "nombre": "Isidora Constanza Flores Contreras",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "04-03-2015"
+  },
+  {
+    "nombre": "Leonor Rocío Flores Sandoval",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "29-03-2015"
+  },
+  {
+    "nombre": "Camila Antonia Galdame Navarrete",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "13-05-2014"
+  },
+  {
+    "nombre": "Hugo Alexis De Jesús González Medina",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "10-02-2015"
+  },
+  {
+    "nombre": "Ignacio Andres Hellman Saez",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "28-10-2014"
+  },
+  {
+    "nombre": "Isidora Anthonia Muñoz Hernández",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "17-12-2014"
+  },
+  {
+    "nombre": "Monserrat Alejandra Muñoz San Martín",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "02-09-2014"
+  },
+  {
+    "nombre": "Gaspar Leonardo Ponce Ponce",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "12-08-2013"
+  },
+  {
+    "nombre": "Josefa Antonia Reyes Anabalón",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "31-10-2014"
+  },
+  {
+    "nombre": "Mateo Ignacio Rivas Sandoval",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "25-06-2014"
+  },
+  {
+    "nombre": "Constanza Isidora Roa Baeza",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "20-01-2015"
+  },
+  {
+    "nombre": "Martín Alonso Roa Sáez",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "02-09-2014"
+  },
+  {
+    "nombre": "Víctor Sebastián Salgado Seguel",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "15-01-2015"
+  },
+  {
+    "nombre": "Gabriela Alexia Sanchez Solis",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "02-02-2015"
+  },
+  {
+    "nombre": "Vicente Antonio San Martin Sandoval",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "29-05-2014"
+  },
+  {
+    "nombre": "Valentina Ignacia San Martín Inostroza",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "08-02-2015"
+  },
+  {
+    "nombre": "Isidora Regina San Martín Navarrete",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "31-10-2014"
+  },
+  {
+    "nombre": "Antonia Monserrat Sepúlveda Oyarce",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "12-02-2015"
+  },
+  {
+    "nombre": "Manuel Jesús Tejeda Vergara",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "16-07-2014"
+  },
+  {
+    "nombre": "Florencia Antonia Toledo Valdebenito",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "30-07-2014"
+  },
+  {
+    "nombre": "Máximo Leonidas Torres Sepúlveda",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "18-12-2014"
+  },
+  {
+    "nombre": "Emilia Fernanda Linnae Urrutia Vallejos",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "11-10-2014"
+  },
+  {
+    "nombre": "Javier Ignacio Venegas Sepúlveda",
+    "curso": "6º Básico B",
+    "fecha_nacimiento": "16-02-2015"
+  },
+  {
+    "nombre": "Catalina Isidora Aedo Rojas",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "17-09-2013"
+  },
+  {
+    "nombre": "Javiera Ignacia Azócar Seguel",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "24-01-2014"
+  },
+  {
+    "nombre": "Yahmpier Alejandro Badilla Zapata",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "21-02-2014"
+  },
+  {
+    "nombre": "Dylan Alexis Baeza Lagos",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "11-09-2013"
+  },
+  {
+    "nombre": "Paz Gabriela Bascuñán Gutiérrez",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "04-02-2014"
+  },
+  {
+    "nombre": "Isidora Dennisse Bórquez Fuentes",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "24-03-2014"
+  },
+  {
+    "nombre": "Gabriel Agustin Cabrera Machuca",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "24-07-2013"
+  },
+  {
+    "nombre": "Claudio Andrés Canivilo Valdebenito",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "03-11-2013"
+  },
+  {
+    "nombre": "Jaime Benjamín Ignacio Contreras Muñoz",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "21-02-2014"
+  },
+  {
+    "nombre": "Amparo Trinidad Cortez Figueroa",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "01-07-2013"
+  },
+  {
+    "nombre": "Daniela Andrea Echeverría Barrios",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "29-01-2014"
+  },
+  {
+    "nombre": "Jose Antonio Figueroa Riquelme",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "16-04-2012"
+  },
+  {
+    "nombre": "Fernanda Patricia Godoy Troncoso",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "25-03-2014"
+  },
+  {
+    "nombre": "Martín Alonso González Rodríguez",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "15-01-2014"
+  },
+  {
+    "nombre": "Sebastián Bladimir Marcelo Heredia Urra",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "06-01-2014"
+  },
+  {
+    "nombre": "Fernanda Sofía Lagos Lagos",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "07-11-2013"
+  },
+  {
+    "nombre": "Vicente Antonio Martínez Gutiérrez",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "18-12-2013"
+  },
+  {
+    "nombre": "Josefa Ignacia Martínez Nuñez",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "01-06-2013"
+  },
+  {
+    "nombre": "Rayen Millaray Maturana Navarrete",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "24-03-2014"
+  },
+  {
+    "nombre": "Yohan Alfonso Mella Baros",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "07-06-2013"
+  },
+  {
+    "nombre": "Nancy Aurora Navarrete Palma",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "25-10-2013"
+  },
+  {
+    "nombre": "Constanza María Belén Navarrete Verdugo",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "11-09-2013"
+  },
+  {
+    "nombre": "Catalina Isidora Nuñez Valderrama",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "27-07-2013"
+  },
+  {
+    "nombre": "Lucila Andrea Riquelme Figueroa",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "13-12-2013"
+  },
+  {
+    "nombre": "Catalina Andrea Riquelme Monsalve",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "30-10-2013"
+  },
+  {
+    "nombre": "Maximo Mateo Rivas Toro",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "28-12-2013"
+  },
+  {
+    "nombre": "Antonella Belén Rivera Escalona",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "24-05-2013"
+  },
+  {
+    "nombre": "álvaro Nicolás Rivera Solís",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "24-07-2013"
+  },
+  {
+    "nombre": "Katalina Alejandra Sandoval Muñoz",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "07-12-2013"
+  },
+  {
+    "nombre": "Javiera Constanza Seguel Urquiola",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "12-05-2013"
+  },
+  {
+    "nombre": "Benjamín Alfonso Solís Contreras",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "15-05-2013"
+  },
+  {
+    "nombre": "Catalina Francisca Villablanca Contreras",
+    "curso": "7º Básico A",
+    "fecha_nacimiento": "09-12-2013"
+  },
+  {
+    "nombre": "Joaquín Antonio Aedo Venegas",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "21-07-2013"
+  },
+  {
+    "nombre": "Lisette Antonia Arias Solís",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "27-07-2013"
+  },
+  {
+    "nombre": "María Fernanda Cancino Valle",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "10-06-2013"
+  },
+  {
+    "nombre": "Maya Fabiana Castillo Venegas",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "21-02-2014"
+  },
+  {
+    "nombre": "Marcelo Hernán Chandía Durán",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "22-02-2014"
+  },
+  {
+    "nombre": "Rodrigo Eduardo Figueroa Olivárez",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "08-12-2013"
+  },
+  {
+    "nombre": "Matias Andres Gutierrez Escalona",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "10-03-2014"
+  },
+  {
+    "nombre": "Francisca Javiera Gutiérrez Muñoz",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "29-08-2013"
+  },
+  {
+    "nombre": "Javier Antonio Gutiérrez Muñoz",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "20-09-2013"
+  },
+  {
+    "nombre": "Gianella Antonela Hernández Riquelme",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "20-12-2013"
+  },
+  {
+    "nombre": "Emilia Victoria Jorge Sandoval",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "13-09-2013"
+  },
+  {
+    "nombre": "Martín Felipe Liempi Medina",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "02-07-2013"
+  },
+  {
+    "nombre": "Benjamín Alonso López Salazar",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "15-02-2014"
+  },
+  {
+    "nombre": "Polett Deniss Molina Ortega",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "02-07-2013"
+  },
+  {
+    "nombre": "Emilia Agustina Muñoz Urra",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "02-07-2013"
+  },
+  {
+    "nombre": "Kristell Estefanía Naranjo Orellana",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "22-02-2014"
+  },
+  {
+    "nombre": "Emilia Antonia Navarrete Roman",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "02-04-2024"
+  },
+  {
+    "nombre": "Denisse Arantza Pino Zapata",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "08-03-2014"
+  },
+  {
+    "nombre": "Kevin Dimitris Quiñones Sanhueza",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "28-10-2013"
+  },
+  {
+    "nombre": "Sofia Antonia Recabarren Moncada",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "17-12-2013"
+  },
+  {
+    "nombre": "Mario Ignacio Rodríguez Serrano",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "08-01-2014"
+  },
+  {
+    "nombre": "Benjamin Ismael Saez Sandoval",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "20-09-2013"
+  },
+  {
+    "nombre": "Izabella Alexa Salamanca Gutierrez",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "18-02-2014"
+  },
+  {
+    "nombre": "Rafaela Esperanza Salazar Beiro",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "21-03-2014"
+  },
+  {
+    "nombre": "Emiliano Tomás Sandoval Polanco",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "03-07-2013"
+  },
+  {
+    "nombre": "Rafael Eduardo San Martín Labarca",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "20-02-2014"
+  },
+  {
+    "nombre": "Bruno Ignacio San Martín Lagos",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "18-11-2013"
+  },
+  {
+    "nombre": "Maithe Montserrat Segovia Navarrete",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "10-10-2013"
+  },
+  {
+    "nombre": "Sayén Noemí Millaray Solís Cortés",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "31-12-2013"
+  },
+  {
+    "nombre": "Salvador Maximiliano Vargas Burgos",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "15-01-2014"
+  },
+  {
+    "nombre": "LIAM ALEXANDER VENEGAS SALAZAR",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "27-04-2013"
+  },
+  {
+    "nombre": "Julieta Monserrat Zapata Cortes",
+    "curso": "7º Básico B",
+    "fecha_nacimiento": "22-02-2014"
+  },
+  {
+    "nombre": "Diego Alfonso Albornoz Rodríguez",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "02-05-2012"
+  },
+  {
+    "nombre": "Brandy Amaraly Araya Sepúlveda",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "26-03-2013"
+  },
+  {
+    "nombre": "Eloísa Catalina Caro Cabrera",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "12-04-2013"
+  },
+  {
+    "nombre": "Sofía Antonia Cea Contreras",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "12-08-2012"
+  },
+  {
+    "nombre": "Constanza Antonia Cea Mardones",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "11-04-2012"
+  },
+  {
+    "nombre": "Nicolás Andrés Cisternas Herrera",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "02-03-2013"
+  },
+  {
+    "nombre": "Vicente Arturo Contreras Jara",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "25-08-2012"
+  },
+  {
+    "nombre": "Graciell Antonella Fernández Ávalos",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "22-05-2013"
+  },
+  {
+    "nombre": "Constanza Danae Flores Ponce",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "03-10-2012"
+  },
+  {
+    "nombre": "Trinidad Francisca González Carrasco",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "01-08-2012"
+  },
+  {
+    "nombre": "Daniel Alejandro Ibáñez Bustamante",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "18-03-2013"
+  },
+  {
+    "nombre": "Ariel Antonio Iturra Sepúlveda",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "14-11-2012"
+  },
+  {
+    "nombre": "Agustín Ignacio Jara Salazar",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "23-10-2012"
+  },
+  {
+    "nombre": "Sofía Ignacia Meneses Sandoval",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "28-02-2013"
+  },
+  {
+    "nombre": "Camila Alexandra Morales Echeverría",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "27-11-2012"
+  },
+  {
+    "nombre": "Agustín Alexis Morales Guerra",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "21-03-2013"
+  },
+  {
+    "nombre": "Fernando Antonio Otárola Celis",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "26-08-2012"
+  },
+  {
+    "nombre": "Angela Denisse Pastén Sepúlveda",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "31-10-2012"
+  },
+  {
+    "nombre": "Emilia Isidora Ponce Riquelme",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "03-11-2012"
+  },
+  {
+    "nombre": "Matías Agustín Rios Olivares",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "27-11-2012"
+  },
+  {
+    "nombre": "Javier Alberto Saez San Martin",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "17-09-2012"
+  },
+  {
+    "nombre": "Josefa Emilia Salazar Riquelme",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "02-05-2013"
+  },
+  {
+    "nombre": "Fernanda Teresa Saldías Monroy",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "27-07-2012"
+  },
+  {
+    "nombre": "Rafael Aníbal Sandoval Aedo",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "29-06-2012"
+  },
+  {
+    "nombre": "Hernán Andrés Sepulveda Sepúlveda",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "08-05-2013"
+  },
+  {
+    "nombre": "Jaime Ignacio Sepúlveda Sánchez",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "06-06-2012"
+  },
+  {
+    "nombre": "Thais Jesús Vásquez Reyes",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "21-05-2013"
+  },
+  {
+    "nombre": "Nicolás Alexis Verdugo Salinas",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "19-11-2012"
+  },
+  {
+    "nombre": "Martín Andrés Vidal Ponce",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "24-06-2012"
+  },
+  {
+    "nombre": "Camilo Francisco Andres Yañez Alcarruz",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "18-03-2013"
+  },
+  {
+    "nombre": "Benjamín Ignacio Zapata Ávilez",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "30-11-2012"
+  },
+  {
+    "nombre": "Trinidad Sofía Zapata Robert",
+    "curso": "8º Básico A",
+    "fecha_nacimiento": "25-05-2013"
+  },
+  {
+    "nombre": "Sofía Isidora Aedo Madariaga",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "05-07-2012"
+  },
+  {
+    "nombre": "Trinidad Ignacia Andrade Rodríguez",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "26-11-2012"
+  },
+  {
+    "nombre": "Gonzalo Andrés Candia Pérez",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "30-10-2011"
+  },
+  {
+    "nombre": "Maximiliano Tomás Canto Zapata",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "27-10-2012"
+  },
+  {
+    "nombre": "Christopher Antonio Contreras Piña",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "17-12-2012"
+  },
+  {
+    "nombre": "Bruno Alberto Cortés Zapata",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "26-09-2012"
+  },
+  {
+    "nombre": "Camila Ignacia Del Valle Cerda",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "10-09-2012"
+  },
+  {
+    "nombre": "Anthonella Pascale Díaz González",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "21-06-2012"
+  },
+  {
+    "nombre": "Benjamín Akia Fernández Aravena",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "15-10-2012"
+  },
+  {
+    "nombre": "Javier Antonio Garrido Campos",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "21-09-2012"
+  },
+  {
+    "nombre": "Isabela Emilia Labra Muñoz",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "08-10-2012"
+  },
+  {
+    "nombre": "Tomás Hernán Leal Cortés",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "04-06-2012"
+  },
+  {
+    "nombre": "Florencia Ignacia Melo Alvarado",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "18-02-2013"
+  },
+  {
+    "nombre": "Vicente Agustín Muñoz Améstica",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "10-09-2012"
+  },
+  {
+    "nombre": "Flavio Agustín Osorio Solís",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "14-09-2012"
+  },
+  {
+    "nombre": "Agustín Alonso Pardo Cares",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "12-09-2012"
+  },
+  {
+    "nombre": "Matías Francisco Parra órdenes",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "26-03-2013"
+  },
+  {
+    "nombre": "Stephanía Ignacia Pezoa Vega",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "04-10-2012"
+  },
+  {
+    "nombre": "Agustin Ignacio Riquelme Vera",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "02-08-2012"
+  },
+  {
+    "nombre": "Gaspar Osvaldo Rodriguez Moya",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "06-09-2012"
+  },
+  {
+    "nombre": "Daniela Isidora Rodríguez Velozo",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "08-11-2012"
+  },
+  {
+    "nombre": "Cristobal Alejandro Romero Lagos",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "11-03-2013"
+  },
+  {
+    "nombre": "Bastián Antonio Salas Cordero",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "16-04-2013"
+  },
+  {
+    "nombre": "Luciana Isidora Salazar Salazar",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "14-05-2013"
+  },
+  {
+    "nombre": "Emilia Pascal Sandoval González",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "05-02-2013"
+  },
+  {
+    "nombre": "Bruno Esteban Sandoval Medina",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "05-07-2012"
+  },
+  {
+    "nombre": "Maximo Andres Sandoval Medina",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "05-07-2012"
+  },
+  {
+    "nombre": "Paz Cristina Sandoval Venegas",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "28-12-2012"
+  },
+  {
+    "nombre": "Matias Alexis San Martín Anabalón",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "25-07-2012"
+  },
+  {
+    "nombre": "Danllaley Francisca Santibañez Gutiérrez",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "12-09-2012"
+  },
+  {
+    "nombre": "Sofía Belén Tobar Poblete",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "17-08-2012"
+  },
+  {
+    "nombre": "Violeta Martina Trujillo Rodriguez",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "09-01-2013"
+  },
+  {
+    "nombre": "Anais Ignacia Uribe Gutierrez",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "04-02-2013"
+  },
+  {
+    "nombre": "Pablo Alejandro Urra Jara",
+    "curso": "8º Básico B",
+    "fecha_nacimiento": "29-11-2012"
+  },
+  {
+    "nombre": "Monserrat Ignacia Aedo Martínez",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "28-10-2009"
+  },
+  {
+    "nombre": "Yuliana Scarlet Baeza Machuca",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "03-05-2010"
+  },
+  {
+    "nombre": "Hector Enrique Cabrera Machuca",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "16-07-2009"
+  },
+  {
+    "nombre": "Carlos javier Cea Silva",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "03-02-2010"
+  },
+  {
+    "nombre": "Brayan Dilan Chávez Higuera",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "07-05-2010"
+  },
+  {
+    "nombre": "Sonya Sophy Andrea Contreras Baeza",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "30-12-2009"
+  },
+  {
+    "nombre": "Ivan Fernando Contreras Valenzuela",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "16-09-2009"
+  },
+  {
+    "nombre": "Martina Ignacia Cortés Zapata",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "13-08-2009"
+  },
+  {
+    "nombre": "Fernando Alonso Espinoza Cereceda",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "07-11-2009"
+  },
+  {
+    "nombre": "Anyell Alexandra Garay Carrasco",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "05-08-2009"
+  },
+  {
+    "nombre": "Fernando Ivan Gonzalez Seguel",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "08-09-2009"
+  },
+  {
+    "nombre": "Simón Emilio González Carrasco",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "19-11-2009"
+  },
+  {
+    "nombre": "Isaac Jesús Guajardo Riffo",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "28-10-2009"
+  },
+  {
+    "nombre": "Isabel Alejandra Hellman Sáez",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "03-06-2009"
+  },
+  {
+    "nombre": "Rocio Antonia Lagos Padilla",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "04-12-2009"
+  },
+  {
+    "nombre": "Ignacia Carolina Melo Uribe",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "11-12-2009"
+  },
+  {
+    "nombre": "Julio Ricardo Muñoz Chavéz",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "10-09-2009"
+  },
+  {
+    "nombre": "Marcelo Esteban Muñoz Inostroza",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "15-09-2009"
+  },
+  {
+    "nombre": "Antonella Rocío Muñoz Morales",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "11-08-2009"
+  },
+  {
+    "nombre": "Lázaro Benjamín Osorio Solís",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "20-11-2009"
+  },
+  {
+    "nombre": "Pascale Millaray Ramírez Gutiérrez",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "24-02-2010"
+  },
+  {
+    "nombre": "Nayareth Esmeralda Reyes Contreras",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "22-02-2010"
+  },
+  {
+    "nombre": "Sofía Valentina Reyes Orellana",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "26-11-2009"
+  },
+  {
+    "nombre": "Antonella Ignacia Roa Ramos",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "17-03-2010"
+  },
+  {
+    "nombre": "Fernando Agustín Salazar Salazar",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "15-10-2009"
+  },
+  {
+    "nombre": "Matilda Gabriela Salazar Vallejos",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "03-06-2010"
+  },
+  {
+    "nombre": "Rodrigo Maximiliano Sandoval Herrera",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "22-04-2009"
+  },
+  {
+    "nombre": "Hellden Omar Antonio Sandoval Ortiz",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "02-10-2008"
+  },
+  {
+    "nombre": "Romina Ignacia Sandoval Osorio",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "25-01-2010"
+  },
+  {
+    "nombre": "Carolina Andrea Sandoval Venegas",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "31-03-2010"
+  },
+  {
+    "nombre": "Nelson Alejandro Sandoval Zúñiga",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "21-05-2009"
+  },
+  {
+    "nombre": "Yahel Andres San Martin Barriga",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "06-07-2009"
+  },
+  {
+    "nombre": "Manuel Alejandro San Martin Sandoval",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "05-10-2009"
+  },
+  {
+    "nombre": "Marco Antonio Seguel Escalona",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "03-08-2009"
+  },
+  {
+    "nombre": "Antonia Ignacia Sepúlveda Rubilar",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "24-09-2009"
+  },
+  {
+    "nombre": "Agustina Fernanda Silva Garrido",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "22-06-2009"
+  },
+  {
+    "nombre": "Angel Leon Soto Cares",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "16-04-2010"
+  },
+  {
+    "nombre": "Rocio Belen Toledo Soto",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "23-12-2009"
+  },
+  {
+    "nombre": "Ignacia Isidora Urrutia Arias",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "27-06-2010"
+  },
+  {
+    "nombre": "Samuel Isaias Valenzuela Fernández",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "30-04-2010"
+  },
+  {
+    "nombre": "Javiera Alejandra Villablanca Muñoz",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "25-06-2009"
+  },
+  {
+    "nombre": "Luana Michel Villarreal Melgarejo",
+    "curso": "3º Medio A",
+    "fecha_nacimiento": "18-08-2009"
+  },
+  {
+    "nombre": "Martín Alejandro Alcarruz Quiñones",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "30-09-2007"
+  },
+  {
+    "nombre": "Vicente Bastián Alegría Altamirano",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "26-06-2007"
+  },
+  {
+    "nombre": "Johans Mathias Baeza Salazar",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "09-10-2008"
+  },
+  {
+    "nombre": "Miguel Angel Bueno Mora",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "24-04-2009"
+  },
+  {
+    "nombre": "Isidora Belén Fernández Sandoval",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "04-09-2008"
+  },
+  {
+    "nombre": "Catalina Yelen González álvarez",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "24-12-2008"
+  },
+  {
+    "nombre": "Rocío Gabriela Herrera Herrera",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "25-07-2008"
+  },
+  {
+    "nombre": "Cristobal Sebastian Jara Tello",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "18-03-2009"
+  },
+  {
+    "nombre": "Daniel Ignacio Lizana Urra",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "21-02-2009"
+  },
+  {
+    "nombre": "Javiera Antonia Machuca Chávez",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "05-12-2008"
+  },
+  {
+    "nombre": "Sofía Antonella Medina Sandoval",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "08-09-2008"
+  },
+  {
+    "nombre": "Juan Ignacio Medrano Sandoval",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "09-05-2009"
+  },
+  {
+    "nombre": "Martina Rebeca Muñoz Medrano",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "22-02-2008"
+  },
+  {
+    "nombre": "Milén Alanis Navarrete Oyarce",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "28-08-2008"
+  },
+  {
+    "nombre": "Fernanda Belen Osorio Bustos",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "08-12-2007"
+  },
+  {
+    "nombre": "Bianka Alexandra Otárola Celis",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "29-08-2008"
+  },
+  {
+    "nombre": "Bastián Felipe Palma Salazar",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "03-08-2008"
+  },
+  {
+    "nombre": "David Eduardo Pastén Sepúlveda",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "27-08-2008"
+  },
+  {
+    "nombre": "Jocelyn Alejandra Ponce Cea",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "29-09-2008"
+  },
+  {
+    "nombre": "Vicente Alexis Riffo Salazar",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "19-01-2009"
+  },
+  {
+    "nombre": "Dylan Antonio Rivera Ramírez",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "26-12-2008"
+  },
+  {
+    "nombre": "Alonso Felix Rivera Saldias",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "24-01-2009"
+  },
+  {
+    "nombre": "Fernanda Javiera Rodríguez Aedo",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "12-04-2009"
+  },
+  {
+    "nombre": "Joaquín Alejandro Rojas Lagos",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "04-12-2008"
+  },
+  {
+    "nombre": "Vicente Ignacio Rojas Lagos",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "04-12-2008"
+  },
+  {
+    "nombre": "Josefa Esperanza Román Muñoz",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "05-02-2009"
+  },
+  {
+    "nombre": "Martín Ignacio Saavedra Jara",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "27-07-2008"
+  },
+  {
+    "nombre": "Carlos Isaias Saavedra Riquelme",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "02-10-2008"
+  },
+  {
+    "nombre": "Paskal Saray Sánchez Ávalos",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "29-09-2008"
+  },
+  {
+    "nombre": "Martina Alejandra Gianina Sandoval Suazo",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "26-01-2009"
+  },
+  {
+    "nombre": "Scarlett Alejandra Sandoval Venegas",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "02-03-2009"
+  },
+  {
+    "nombre": "Constanza Danae San Martín Salazar",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "02-12-2008"
+  },
+  {
+    "nombre": "Benjamin Ignacio Toledo Valdebenito",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "26-02-2009"
+  },
+  {
+    "nombre": "Antonella Paz Torres Fuentes",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "18-09-2008"
+  },
+  {
+    "nombre": "Angeles Vidalita Vargas Rivas",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "19-06-2009"
+  },
+  {
+    "nombre": "Alexander Antonio Vásquez Reyes",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "02-01-2008"
+  },
+  {
+    "nombre": "Agustina Trinidad Villablanca Baeza",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "06-02-2009"
+  },
+  {
+    "nombre": "Javier Sebastián Zapata Andrade",
+    "curso": "4º Medio A",
+    "fecha_nacimiento": "09-11-2008"
+  },
+  {
+    "nombre": "Alexis Emilio Aedo Montero",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "23-08-2011"
+  },
+  {
+    "nombre": "Denisse Isabel Alfaro Mora",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "18-08-2011"
+  },
+  {
+    "nombre": "Camila Jesabel Alvial Olivares",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "21-11-2010"
+  },
+  {
+    "nombre": "Emilia Paz Belmar Ponce",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "30-08-2011"
+  },
+  {
+    "nombre": "Ignacio Alejandro Carrasco Navarrete",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "15-09-2011"
+  },
+  {
+    "nombre": "Martin Ignacio Cea Inostroza",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "12-05-2012"
+  },
+  {
+    "nombre": "Matías Josué Cid Contreras",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "05-05-2012"
+  },
+  {
+    "nombre": "Martín Isaac Cifuentes Acuña",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "16-06-2012"
+  },
+  {
+    "nombre": "Maximiliano Esteban Contreras Cisternas",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "16-09-2011"
+  },
+  {
+    "nombre": "Tomás Ignacio Franco Sepúlveda",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "24-10-2011"
+  },
+  {
+    "nombre": "Waldo Emilio González Cisterna",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "03-01-2012"
+  },
+  {
+    "nombre": "Tomás Alonso González Cuevas",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "05-05-2011"
+  },
+  {
+    "nombre": "Escarlet Andrea Gutiérrez Mora",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "17-09-2011"
+  },
+  {
+    "nombre": "Esteban Alexis Jaque Chandía",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "09-11-2011"
+  },
+  {
+    "nombre": "Eduardo Andrés De La Cruz Jara Vásquez",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "11-06-2011"
+  },
+  {
+    "nombre": "Luisa Fernanda Martínez Quezada",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "19-06-2010"
+  },
+  {
+    "nombre": "Isidora Annais Medrano Soto",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "18-01-2012"
+  },
+  {
+    "nombre": "Víctor Manuel Pacheco Hernández",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "17-08-2011"
+  },
+  {
+    "nombre": "Trinidad Ignacia Páez Madariaga",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "27-11-2011"
+  },
+  {
+    "nombre": "Francisco Miguel Parra Galaz",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "17-12-2010"
+  },
+  {
+    "nombre": "Joaquín Alejandro Pino Salazar",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "14-10-2011"
+  },
+  {
+    "nombre": "Maria Margarita Ramírez Gutiérrez",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "02-03-2012"
+  },
+  {
+    "nombre": "Josefa Ignacia Ramírez Martínez",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "22-08-2011"
+  },
+  {
+    "nombre": "Matias Alexander Ramos Gutiérrez",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "10-06-2010"
+  },
+  {
+    "nombre": "Agustín Ignacio Recabarren Moncada",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "31-05-2011"
+  },
+  {
+    "nombre": "Felipe Alejandro Retamales Rodriguez",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "10-12-2011"
+  },
+  {
+    "nombre": "Yerald Andrés Riquelme Baeza",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "29-11-2011"
+  },
+  {
+    "nombre": "Dilan Cristobal Riquelme Villablanca",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "24-12-2011"
+  },
+  {
+    "nombre": "Martina Isidora Rivas Saavedra",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "14-01-2012"
+  },
+  {
+    "nombre": "Bastian Maximiliano Rivas Sepulveda",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "16-04-2011"
+  },
+  {
+    "nombre": "Danae Ignacia Sáez Solís",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "18-01-2012"
+  },
+  {
+    "nombre": "Angel Eduardo Salas Cordero",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "24-11-2010"
+  },
+  {
+    "nombre": "Rayen Antonella Salas Fernández",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "14-09-2011"
+  },
+  {
+    "nombre": "Fabián Andrés Sandoval Cabrera",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "07-04-2011"
+  },
+  {
+    "nombre": "Monserrat Estefani Sandoval Faúndez",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "26-10-2011"
+  },
+  {
+    "nombre": "Natali Noemí Sandoval Sepúlveda",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "13-09-2011"
+  },
+  {
+    "nombre": "Tamara Antonia San Martín Cea",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "21-03-2012"
+  },
+  {
+    "nombre": "Matías Ariel San Martín Labarca",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "04-11-2011"
+  },
+  {
+    "nombre": "Cristobal Emiliano Sepulveda Asencio",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "30-06-2011"
+  },
+  {
+    "nombre": "Matías Andrés Solís Garcés",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "08-03-2012"
+  },
+  {
+    "nombre": "Sergio Vicente Toledo Soto",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "08-06-2011"
+  },
+  {
+    "nombre": "Cristobal Andres Vega Vega",
+    "curso": "1º Medio A TP",
+    "fecha_nacimiento": "16-01-2012"
+  },
+  {
+    "nombre": "Sebastian Ignacio Aedo Sandoval",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "27-03-2012"
+  },
+  {
+    "nombre": "Catherine Antonia Becerra Miranda",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "06-05-2012"
+  },
+  {
+    "nombre": "Victoria Esperanza Brito Sandoval",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "13-12-2011"
+  },
+  {
+    "nombre": "Rafael Cancino Eulner",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "11-11-2011"
+  },
+  {
+    "nombre": "Madai Esperanza Castillo Navarrete",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "28-07-2011"
+  },
+  {
+    "nombre": "Felipe Nathanael Eudocio Castillo Vásquez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "14-02-2012"
+  },
+  {
+    "nombre": "Carlos Antonio Contreras Salazar",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "26-01-2012"
+  },
+  {
+    "nombre": "Agustín Antonio Córdova Gutiérrez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "16-01-2012"
+  },
+  {
+    "nombre": "María Ignacia Figueroa Contreras",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "29-07-2011"
+  },
+  {
+    "nombre": "Jesus Alexander Gaete Morales",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "14-09-2011"
+  },
+  {
+    "nombre": "Isaias Esteban Garay Rivas",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "11-07-2011"
+  },
+  {
+    "nombre": "Florencia Paz Ignacia Gonzalez Muñoz",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "02-09-2011"
+  },
+  {
+    "nombre": "Samuel Bayron González álvarez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "11-07-2011"
+  },
+  {
+    "nombre": "Eduardo Enrique González Medina",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "07-08-2010"
+  },
+  {
+    "nombre": "Agustín Alonso González Rodríguez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "09-06-2011"
+  },
+  {
+    "nombre": "Sebastián Enrique Hernández Acuña",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "30-04-2012"
+  },
+  {
+    "nombre": "Martina Ignacia Herrera Ponce",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "23-01-2012"
+  },
+  {
+    "nombre": "Amanda Paola Lagos Aedo",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "10-12-2011"
+  },
+  {
+    "nombre": "Rayen Ignacia Lagos Candia",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "11-02-2012"
+  },
+  {
+    "nombre": "Benjamin Andres Lobos San Martin",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "12-12-2011"
+  },
+  {
+    "nombre": "Daroma Elizabeth Martínez Lagos",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "14-01-2012"
+  },
+  {
+    "nombre": "Christopher Antonio Medina Espinoza",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "07-11-2011"
+  },
+  {
+    "nombre": "Franco Eduardo Muñoz ávila",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "24-12-2011"
+  },
+  {
+    "nombre": "Vicente Ignacio Narváez San Martín",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "02-08-2011"
+  },
+  {
+    "nombre": "Krhysna Millaray Olate Mella",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "07-03-2012"
+  },
+  {
+    "nombre": "Sebastián Emiliano Palma Dedes",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "26-10-2011"
+  },
+  {
+    "nombre": "Maira Analia Pinto Mardonez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "25-07-2011"
+  },
+  {
+    "nombre": "Vicente Antonio Ponce Henríquez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "26-10-2011"
+  },
+  {
+    "nombre": "Javiera Ignacia Ramírez Fuentes",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "11-01-2012"
+  },
+  {
+    "nombre": "David Alejandro Rivas Echeverria",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "07-09-2011"
+  },
+  {
+    "nombre": "Valentina Ignacia Rodríguez Rodríguez",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "20-06-2012"
+  },
+  {
+    "nombre": "Nicolás Antonio Román Baeza",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "24-10-2011"
+  },
+  {
+    "nombre": "Benjamín Isaac Ruíz Llanos",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "09-01-2012"
+  },
+  {
+    "nombre": "Agustín Emilio Saavedra San Martín",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "28-08-2011"
+  },
+  {
+    "nombre": "Sofía Belén Sandoval Guzmán",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "23-08-2011"
+  },
+  {
+    "nombre": "Maximiliano San Martín Pastén",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "29-08-2011"
+  },
+  {
+    "nombre": "Alison Colomba San Martín Quezada",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "30-03-2012"
+  },
+  {
+    "nombre": "Julieta Paz Sepúlveda Rubilar",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "14-10-2011"
+  },
+  {
+    "nombre": "Luis Ignacio Sepúlveda Vergara",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "12-11-2011"
+  },
+  {
+    "nombre": "Leonel Esteban Vidal Sepúlveda",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "09-02-2012"
+  },
+  {
+    "nombre": "Cristian Alejandro Zapata Monsalves",
+    "curso": "1º Medio B TP",
+    "fecha_nacimiento": "08-12-2010"
+  },
+  {
+    "nombre": "Estefania Alejandra Alcarruz Rodriguez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "24-11-2009"
+  },
+  {
+    "nombre": "Constanza Valentina Alvarez Álvarez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "19-08-2010"
+  },
+  {
+    "nombre": "Martina Ignacia Arias Cisternas",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "29-10-2010"
+  },
+  {
+    "nombre": "Francisca Isidora Aroca Mejías",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "05-02-2011"
+  },
+  {
+    "nombre": "Mariana Alejandra Arteaga Vergara",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "08-05-2011"
+  },
+  {
+    "nombre": "Pamela Antonia Badilla Zapata",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "21-07-2010"
+  },
+  {
+    "nombre": "Monserrat Belen Baeza Baeza",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "20-01-2011"
+  },
+  {
+    "nombre": "Leonardo Antonio Barrera Aedo",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "08-02-2011"
+  },
+  {
+    "nombre": "Felipe Agustin Barriga Vasquez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "06-05-2011"
+  },
+  {
+    "nombre": "Benjamin Antonio Candia Contreras",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "04-01-2011"
+  },
+  {
+    "nombre": "Melani Daniela Caro Henríquez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "17-03-2011"
+  },
+  {
+    "nombre": "Francisca Ignacia Cerda Muñoz",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "23-08-2010"
+  },
+  {
+    "nombre": "Francisca Valentina Cifuentes Baeza",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "27-09-2010"
+  },
+  {
+    "nombre": "Vicente Javier Escalona Garrido",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "08-08-2010"
+  },
+  {
+    "nombre": "JHOAN FIERRO RODRIGUEZ",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "12-04-2021"
+  },
+  {
+    "nombre": "Sayen Sabina Gajardo Conejeros",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "22-09-2010"
+  },
+  {
+    "nombre": "Cristofer Andrés Garay Espinoza",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "23-12-2009"
+  },
+  {
+    "nombre": "Constanza Javiera Guajardo Nova",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "21-05-2010"
+  },
+  {
+    "nombre": "Benjamin Ignacio Gutierrez Escalona",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "15-08-2010"
+  },
+  {
+    "nombre": "Camila Andrea Gutiérrez Gutiérrez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "27-02-2011"
+  },
+  {
+    "nombre": "Felipe Antonio Gutiérrez Gutiérrez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "26-07-2010"
+  },
+  {
+    "nombre": "Yendhenlyn Noemí Higuera Rosales",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "30-07-2010"
+  },
+  {
+    "nombre": "Bastián Emiliano Huenuán González",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "28-10-2010"
+  },
+  {
+    "nombre": "Vicente Omar Ibáñez Bustamante",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "25-01-2011"
+  },
+  {
+    "nombre": "Samuel Eduardo Iturra Sepúlveda",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "16-02-2011"
+  },
+  {
+    "nombre": "Benjamin Ignacio Lagos ávila",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "20-06-2010"
+  },
+  {
+    "nombre": "Monserrat Antonella Oyarce Cerna",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "28-04-2011"
+  },
+  {
+    "nombre": "Catalina Monserrat Pereira Bustos",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "30-09-2010"
+  },
+  {
+    "nombre": "Valentina Ignacia Quilodrán Villarreal",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "22-12-2010"
+  },
+  {
+    "nombre": "Nicolás Antony Roa Ortiz",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "30-05-2011"
+  },
+  {
+    "nombre": "Thiare Del Pilar Sandoval Vizcarra",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "26-05-2011"
+  },
+  {
+    "nombre": "Gianella Stephania Spielmann Horta",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "02-10-2010"
+  },
+  {
+    "nombre": "Antonia Belén Trujillo Rodriguez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "15-03-2011"
+  },
+  {
+    "nombre": "Catalina Antonia Vega Rodríguez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "17-06-2011"
+  },
+  {
+    "nombre": "Javiera Andrea Venegas Salazar",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "22-09-2009"
+  },
+  {
+    "nombre": "Monserrat Anais Villablanca Saez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "28-04-2011"
+  },
+  {
+    "nombre": "Victoria Paz Vivallo Gutiérrez",
+    "curso": "2º Medio A TP",
+    "fecha_nacimiento": "29-01-2011"
+  },
+  {
+    "nombre": "Vicente León Aedo Sandoval",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "21-05-2010"
+  },
+  {
+    "nombre": "Lia Tamar Albornoz Silva",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "26-10-2010"
+  },
+  {
+    "nombre": "Benjamín Fernando Ávila Sáez",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "11-07-2010"
+  },
+  {
+    "nombre": "Sophia Florencia Candia Muñoz",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "23-03-2011"
+  },
+  {
+    "nombre": "Christian Jean Pierre Carrasco Osorio",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "13-03-2011"
+  },
+  {
+    "nombre": "Agustín Eduardo Contreras Bascuñán",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "18-12-2010"
+  },
+  {
+    "nombre": "Nain Isai Contreras Molina",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "01-09-2010"
+  },
+  {
+    "nombre": "José Lucas Donoso Ibarra",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "30-08-2010"
+  },
+  {
+    "nombre": "Tania Isabel Galdame Navarrete",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "20-10-2010"
+  },
+  {
+    "nombre": "Emanuel Gabriel Gutiérrez Troncoso",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "15-12-2010"
+  },
+  {
+    "nombre": "Sebastián Alonso Henríquez Saez",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "07-01-2011"
+  },
+  {
+    "nombre": "Emilia Leonor Hernández Acuña",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "05-11-2010"
+  },
+  {
+    "nombre": "Alejandra Ignacia Hernández Navarrete",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "31-01-2011"
+  },
+  {
+    "nombre": "Ismael Felipe Jara Soto",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "05-07-2010"
+  },
+  {
+    "nombre": "Isidora Ignacia Lagos Guerra",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "26-11-2010"
+  },
+  {
+    "nombre": "Antonella Agustina Lazcano García",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "30-10-2010"
+  },
+  {
+    "nombre": "Ammy Joset Medina Poblete",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "10-10-2010"
+  },
+  {
+    "nombre": "Polet Denisse Molina Solís",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "01-10-2010"
+  },
+  {
+    "nombre": "Christe Love Monier Monier",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "12-02-2011"
+  },
+  {
+    "nombre": "David Esteban Peralta Villaseñor",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "31-10-2010"
+  },
+  {
+    "nombre": "Josefina Antonia Rodriguez Moya",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "25-11-2010"
+  },
+  {
+    "nombre": "Vicente Nicolás Rosales Sandoval",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "11-12-2010"
+  },
+  {
+    "nombre": "Agustín Eduardo Ruiz Contreras",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "26-11-2010"
+  },
+  {
+    "nombre": "Gaspar Esteban Ruiz Saavedra",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "17-10-2010"
+  },
+  {
+    "nombre": "Vicente Isaias Eduardo Salamanca Fuenzalida",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "12-05-2010"
+  },
+  {
+    "nombre": "Lucas Enrique Seguel Urquiola",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "26-11-2010"
+  },
+  {
+    "nombre": "Cristobal Alexander Soto Cares",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "09-03-2011"
+  },
+  {
+    "nombre": "Nabit Said Umanzor Muñoz",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "22-03-2011"
+  },
+  {
+    "nombre": "Javiera Antonia Urra Polanco",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "27-01-2011"
+  },
+  {
+    "nombre": "Diego Alonso Valenzuela Lecaros",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "27-05-2011"
+  },
+  {
+    "nombre": "Bastián Alonso Vásquez Fuentealba",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "08-05-2010"
+  },
+  {
+    "nombre": "Florencia Trinidad Vásquez Perez",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "11-11-2010"
+  },
+  {
+    "nombre": "Monserrat Guicela Vega Baeza",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "07-03-2011"
+  },
+  {
+    "nombre": "Estefanía Alejandra Veliz Ruz",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "22-12-2010"
+  },
+  {
+    "nombre": "Martin Eduardo Villablanca Ruiz",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "23-11-2010"
+  },
+  {
+    "nombre": "Bryttany Katherine Zúñiga Sandoval",
+    "curso": "2º Medio B TP",
+    "fecha_nacimiento": "05-05-2011"
+  },
+  {
+    "nombre": "Antonella Eloísa Aedo Cisterna",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "05-04-2009"
+  },
+  {
+    "nombre": "Isidora Joaquina Aedo Sandoval",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "14-07-2008"
+  },
+  {
+    "nombre": "Aracely Alexandra Bahamondes Martinez",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "27-03-2010"
+  },
+  {
+    "nombre": "Benjamín Andrés Briones Flores",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "17-01-2010"
+  },
+  {
+    "nombre": "Cristobal Antonio Candia Torres",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "21-06-2009"
+  },
+  {
+    "nombre": "Fabián Nicolás Castro Daza",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "05-12-2008"
+  },
+  {
+    "nombre": "Alejandro Enrique Cea Contreras",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "13-12-2009"
+  },
+  {
+    "nombre": "Sebastián Ignacio Chandía Baeza",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "07-04-2010"
+  },
+  {
+    "nombre": "Simón Andrés Chávez Rosales",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "29-04-2009"
+  },
+  {
+    "nombre": "Matías Alberto Cheuquián Sandoval",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "01-03-2009"
+  },
+  {
+    "nombre": "Trinidad Carolina Del Valle Godoy",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "30-03-2010"
+  },
+  {
+    "nombre": "Maximiliano Andres Fuenzalida Canales",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "19-04-2010"
+  },
+  {
+    "nombre": "Ignacia Antonia Garrido San Martín",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "03-11-2009"
+  },
+  {
+    "nombre": "Camila Florencia Godoy Sandoval",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "06-08-2009"
+  },
+  {
+    "nombre": "Fernanda Victoria Lagos Medina",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "11-05-2010"
+  },
+  {
+    "nombre": "Manuel Jesús Lillo Álvarez",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "19-11-2008"
+  },
+  {
+    "nombre": "Martín Ignacio Navarrete Navarrete",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "24-01-2009"
+  },
+  {
+    "nombre": "Franco Antonio Navarrete Villablanca",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "06-04-2009"
+  },
+  {
+    "nombre": "Priscilla Antonia Parra órdenes",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "20-07-2009"
+  },
+  {
+    "nombre": "Kevin Antonio Poblete Poblete",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "22-05-2010"
+  },
+  {
+    "nombre": "Julián Ignacio Poblete Riquelme",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "13-05-2010"
+  },
+  {
+    "nombre": "Isabel Andrea Ramírez Gutiérrez",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "24-02-2010"
+  },
+  {
+    "nombre": "Juan Francisco Ruz Gajardo",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "10-02-2010"
+  },
+  {
+    "nombre": "Hans Aldo Eloy Salgado Valenzuela",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "14-09-2008"
+  },
+  {
+    "nombre": "katalina Belen Sandoval Otarola",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "21-05-2008"
+  },
+  {
+    "nombre": "Damian Ignacio Sandoval Polanco",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "25-04-2009"
+  },
+  {
+    "nombre": "Lilian Antonella Santibáñez Sandoval",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "04-03-2010"
+  },
+  {
+    "nombre": "Martina Antonella Silva Jerez",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "08-05-2010"
+  },
+  {
+    "nombre": "Efrain Alfonso Solis Arzola",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "14-02-2010"
+  },
+  {
+    "nombre": "María Paz Suazo Muñoz",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "25-03-2010"
+  },
+  {
+    "nombre": "Francisca Emilia Zurita Bravo",
+    "curso": "3º Medio A TP",
+    "fecha_nacimiento": "17-12-2009"
+  },
+  {
+    "nombre": "Mario Ramón Aedo Urra",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "14-01-2008"
+  },
+  {
+    "nombre": "Jonatan Damian Contreras Zapata",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "23-03-2008"
+  },
+  {
+    "nombre": "Simón Pedro Antonio Farías Ávalos",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "30-09-2008"
+  },
+  {
+    "nombre": "Gabriela Godoy Carreño",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "01-11-2008"
+  },
+  {
+    "nombre": "Claudia Alexandra Guzmán Jara",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "23-10-2008"
+  },
+  {
+    "nombre": "Wladimir Sebastian Inostroza Troncoso",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "10-06-2009"
+  },
+  {
+    "nombre": "Bastián Alejandro Jara Jara",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "16-12-2008"
+  },
+  {
+    "nombre": "Fernanda Belén Lema Avilez",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "31-12-2008"
+  },
+  {
+    "nombre": "Joaquín Antonio Luengo Aedo",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "26-12-2008"
+  },
+  {
+    "nombre": "Aracely Constanza Martínez Gutiérrez",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "16-11-2008"
+  },
+  {
+    "nombre": "Estefanía Alejandra Reyes Contreras",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "29-10-2008"
+  },
+  {
+    "nombre": "Maximiliano Antonio Sandoval Sandoval",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "20-12-2008"
+  },
+  {
+    "nombre": "Sofía Antonella Silva Orellana",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "08-04-2009"
+  },
+  {
+    "nombre": "María Eva Tapia Santander",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "03-09-2008"
+  },
+  {
+    "nombre": "Antonia Ignacia Uribe Rivas",
+    "curso": "4º Medio E TP",
+    "fecha_nacimiento": "05-08-2008"
+  }
+]

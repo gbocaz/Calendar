@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Aviso diario{% endblock %}
+{% block heading %}Correo diario{% endblock %}
+{% block content %}
+<section class="grid-2">
+  <article class="card">
+    <h2>Configuración</h2>
+    <p class="muted">Cada día a las {{ hora }} (Chile) se envía el listado de colaboradores y el de alumnos con su curso.</p>
+    <form id="form-aviso">
+      <label>Destinatarios (separa con coma)
+        <input name="destinatarios" value="{{ destinatarios }}" placeholder="inspectoria@colegio.cl, direccion@colegio.cl" />
+      </label>
+      <label class="check">
+        <input type="checkbox" name="daily_on" {% if daily_on %}checked{% endif %} /> Enviar aviso automático a las {{ hora }}
+      </label>
+      <p class="muted">{% if mail_ready %}Gmail está configurado.{% else %}Faltan GMAIL_ADDRESS y GMAIL_APP_PASSWORD en .env (contraseña de aplicación de Gmail).{% endif %}</p>
+      <div class="actions-row">
+        <button class="btn" type="submit">Guardar</button>
+        <button class="btn ghost" type="button" id="btn-enviar">Enviar aviso de hoy ahora</button>
+      </div>
+    </form>
+  </article>
+  <article class="card">
+    <h2>Asunto de hoy</h2>
+    <p><strong>{{ subject }}</strong></p>
+    <pre class="preview-text">{{ preview_text }}</pre>
+  </article>
+</section>
+<section class="card">
+  <h2>Vista del correo</h2>
+  <iframe class="mail-frame" srcdoc="{{ preview_html | e }}"></iframe>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>bootAvisos();</script>
+{% endblock %}

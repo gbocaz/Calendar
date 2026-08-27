@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+data/maryward.db
+data/google_token.json
+data/*.db
+*.db
+.DS_Store
+.idea/
+.vscode/

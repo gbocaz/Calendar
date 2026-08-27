@@ -1,0 +1,849 @@
+[
+  {
+    "rut": "17.061.825-4",
+    "nombre": "GIOVANNA MARJORIE ACUÑA VASQUEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "30-10-1988",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.077.405-1",
+    "nombre": "VALENTINA PAZ AEDO FRITZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "14-02-1999",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.414.611-6",
+    "nombre": "RAQUEL ADRIANA AGUILERA FUENTES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "8-08-1996",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "22.741.214-3",
+    "nombre": "OSCAR EDUARDO ALBAN LA TORRE",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "14-11-1980",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.515.803-3",
+    "nombre": "JUAN ANTONIO ALCARRUZ BAEZA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "8-06-1967",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.220.067-4",
+    "nombre": "CELIA MARIA AÑAZCO OLIVA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "21-06-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.219.616-2",
+    "nombre": "VERONICA ALEJANDRA ARIAS RODRIGUEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "15-06-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.104.415-3",
+    "nombre": "SUSANA DEL CARMEN ARRIAGADA JOFRE",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "23-08-1964",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.166.396-6",
+    "nombre": "ANDREA DEL CARMEN BAEZA ESPINOZA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "8-12-1990",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "14.263.582-8",
+    "nombre": "MARTA ELENA BAEZA SANDOVAL",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "19-03-1970",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.073.297-5",
+    "nombre": "YARASET DOMIIC BAEZA SANDOVAL",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "4-12-1995",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.775.376-8",
+    "nombre": "VICTORIA BAEZA SAN MARTIN",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "14-01-1963",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "12.198.757-0",
+    "nombre": "ANA MARIA BAEZA ZURITA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "20-09-1972",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "13.577.752-8",
+    "nombre": "EVELYN ANDREA BECERRA VILLAGRA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "9-01-1979",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "13.377.188-3",
+    "nombre": "GABRIEL EDUARDO BOCAZ SALAMANCA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "10-01-1978",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.374.269-6",
+    "nombre": "CRISELDA ISAMAR BOGUER SALAZAR",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "11-12-1996",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.878.001-1",
+    "nombre": "MARIA CECILIA BUSTAMANTE CONTRERAS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "26-07-1984",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.037.310-5",
+    "nombre": "LINO ANDRES CABEZAS AVILES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "1-07-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.946.068-4",
+    "nombre": "JAVIERA ANTONIA CABRERA CARCAMO",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "26-05-1998",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.729.701-1",
+    "nombre": "KEVIN ALFREDO CADER VILLABLANCA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "30-03-2001",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.259.196-8",
+    "nombre": "MARIA CECILIA CAMPOS CAMPOS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "27-08-1970",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.783.387-K",
+    "nombre": "ALICIA DE LAS MERCEDES CANDIA SOLIS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "27-11-1987",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "13.798.030-4",
+    "nombre": "YESICA DEL CARMEN CARES AEDO",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "2-03-1980",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "12.730.440-8",
+    "nombre": "SANDRA DE LAS MERCEDES CARES SANDOVAL",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "29-09-1975",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.473.487-2",
+    "nombre": "CONSUELO ANDREA CARRASCO TORO",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "1-10-1982",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.921.366-8",
+    "nombre": "LUIS REINALDO CARRASCO VASQUEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "2-01-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.077.699-2",
+    "nombre": "FRANCISCA IGNACIA CASTILLO FERRADA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "30-03-1999",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.888.735-5",
+    "nombre": "PAULINA ANDREA CASTILLO TOLOZA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "11-07-1984",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.796.942-3",
+    "nombre": "SARA PAZ CASTRO GALAZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "10-12-1997",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.216.836-K",
+    "nombre": "DANIELA VERONICA CASTRO NAVARRETE",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": null,
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.548.982-6",
+    "nombre": "MARTA ELENA CONTRERAS OLIVARES",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "19-06-1959",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.999.151-1",
+    "nombre": "CARMEN BLANCA CONTRERAS SALDIAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "8-01-1973",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.600.341-5",
+    "nombre": "CATHERINE LORENA CONTRERAS TORRES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "28-08-1987",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.857.646-K",
+    "nombre": "JORGE ISMAEL DIAZ HERRERA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "10-09-1995",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.431.179-3",
+    "nombre": "DANIELA FERNANDA DURAN VARGAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "26-03-1982",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.879.320-2",
+    "nombre": "JORGE ANDRES FLORES VERA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "18-01-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.026.768-3",
+    "nombre": "ALICIA FUENTEALBA NAVARRETE",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "12-07-1968",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.062.717-2",
+    "nombre": "ROBERTO ESTEBAN GALVEZ CONCHA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "22-05-1989",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "11.536.911-3",
+    "nombre": "MARCELA ISABEL GARRIDO VERA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "18-12-1970",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.155.876-8",
+    "nombre": "JESSICA IRENIA GARRIDO ZAPATA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "15-08-1991",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.856.510-7",
+    "nombre": "ELIZABETH EUFENIA GONZALEZ BURGOS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "26-12-1994",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.295.517-3",
+    "nombre": "JUANA DE DIOS GONZALEZ MEDINA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "5-01-1997",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "14.010.326-8",
+    "nombre": "MIGUEL ANGEL GONZALEZ ROJAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "21-09-1981",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "14.438.596-9",
+    "nombre": "LISETTE ANGELICA GONZALEZ YAÑEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "22-09-1978",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.267.040-7",
+    "nombre": "LISETTE ALEJANDRA GUTIERREZ BAEZA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "15-07-1999",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.469.166-5",
+    "nombre": "BASTIAN ALEJANDRO GUTIERREZ LARA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "20-04-2000",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.496.865-0",
+    "nombre": "ELISA JEANNETHE GUTIERREZ NEIRA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "6-03-1987",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.429.051-0",
+    "nombre": "ENEMORA DEL CARMEN GUTIERREZ PEDRAZA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": null,
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.725.737-7",
+    "nombre": "DARIO JESUS GUTIERREZ SANDOVAL",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "13-06-1997",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "12.198.525-K",
+    "nombre": "VERONICA DE LAS MERCEDES HERRERA SALDIAS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "20-12-1971",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.599.782-6",
+    "nombre": "DIANA ANDREA IBAÑEZ BRIONES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "25-05-1984",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.756.383-8",
+    "nombre": "KATERINNE CONSTANZA INOSTROZA SALAZAR",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "5-07-1991",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.219.132-2",
+    "nombre": "CRISTINA ALEJANDRA IRRIBARRA ACUÑA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "2-07-1986",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "12.093.331-0",
+    "nombre": "JACQUELINE CARMEN JIMENEZ HERNANDEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "20-06-1969",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.374.228-9",
+    "nombre": "GABRIELA ELIZABETH LAGOS MEDINA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "25-02-1997",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.138.205-2",
+    "nombre": "TERESA DE LOURDES LARA LARA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "30-10-1962",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.011.408-8",
+    "nombre": "MARIA JOSE LATORRE BARIBAT",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "7-07-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.217.126-7",
+    "nombre": "DIEGO ALBERTO LIRA GODOY",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "4-08-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.645.817-7",
+    "nombre": "MARIA CECILIA LUARTE SANCHEZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "18-03-1964",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.491.959-7",
+    "nombre": "CAROLINA ISABEL MACHUCA RUIZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "28-01-1983",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.987.926-3",
+    "nombre": "MILLARAY VALENTINA MANOSALVA ROJAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "11-03-2022",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.998.376-0",
+    "nombre": "ANA MARIA MARDONES JIMENEZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "20-11-1964",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.457.159-7",
+    "nombre": "DARWIN FRANCISCO MARDONEZ CACERES",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "29-05-1989",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.953.682-3",
+    "nombre": "MARIA ELENA MARTINEZ VASQUEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "9-11-1984",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.219.331-4",
+    "nombre": "IRENE DEL CARMEN MENDOZA SEPULVEDA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "2-02-1963",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.549.361-8",
+    "nombre": "VALERYN ISABEL MILCHIO CASTRO",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "9-05-1997",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "11.573.204-8",
+    "nombre": "MARIA VICTORIA MONTECINOS RIQUELME",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "5-11-1970",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.267.865-3",
+    "nombre": "ESTEBAN EDUARDO MORAGA TRONCOSO",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "10-12-1999",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.185.979-3",
+    "nombre": "GLADYS DE LAS MERCEDES MORALES CABRERA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "31-10-1959",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.432.036-3",
+    "nombre": "TERESA ALBERTINA MORALES CONTRERAS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "11-02-1994",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.826.466-3",
+    "nombre": "JORGE DE LA CRUZ MUÑOZ CANDIA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "17-01-1963",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "13.859.027-5",
+    "nombre": "JOSE EUGENIO MUÑOZ LAGOS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "7-01-1980",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "13.377.278-2",
+    "nombre": "PABLINA DEL ROSARIO NAVARRETE BARRA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "12-02-1978",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "14.453.813-7",
+    "nombre": "PAOLA SCARLET OCARES DIAZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "24-12-1972",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.232.222-4",
+    "nombre": "CAROLINA ANDREA OÑATE YAÑEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "17-09-1982",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "13.344.587-0",
+    "nombre": "PRISCILA ROSSANA ORDENES AVILES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "25-06-1978",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.748.250-1",
+    "nombre": "YARITZA ALEXANDRA ORTIZ CAMPOS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "9-11-1990",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "11.447.254-9",
+    "nombre": "NIEVES DEL CARMEN OSORIO JARA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "5-08-1969",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.755.089-2",
+    "nombre": "NAZARET DE LAS MERCEDES OSORIO SAEZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "19-11-1990",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.446.260-9",
+    "nombre": "CRISTOBAL OSVALDO PARRA VILLAGRAN",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "12-10-1986",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.878.500-5",
+    "nombre": "VIVIANA ISABEL PEREZ GAETE",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "11-10-1984",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.031.083-3",
+    "nombre": "JAVIER ANDRES PINILLA CANDIA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "27-04-1995",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.130.300-1",
+    "nombre": "CAROLINA IVONNE QUEZADA OSSES",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "14-03-1989",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.451.646-2",
+    "nombre": "MARIA JOSE QUEZADA RIQUELME",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "13-06-1993",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.629.544-9",
+    "nombre": "JENIFER ALEJANDRA RAMIREZ CERDA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "24-09-2001",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.218.516-0",
+    "nombre": "KAREN NATHALY RAMIREZ RODRIGUEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "5-04-1986",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.496.025-0",
+    "nombre": "KARINNA ALEJANDRA RAMOS MARDONES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "2-12-1986",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "14.027.074-1",
+    "nombre": "MARCELO ANTONIO RETAMAL MORA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "5-06-1981",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.452.564-K",
+    "nombre": "LORENA CONCEPCION REYES CERDA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "24-11-1993",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.351.189-2",
+    "nombre": "ANA MARIA REYES SOLIS",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "19-10-1989",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.016.421-3",
+    "nombre": "MARGARITA DEL TRANSITO RIQUELME NUÑEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "26-08-1963",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.755.661-0",
+    "nombre": "CAROL NICOL RIQUELME RIQUELME",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "6-09-1990",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.073.409-9",
+    "nombre": "FERNANDA TAIZ RIQUELME RIVAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "7-01-1996",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.220.441-6",
+    "nombre": "JONATHAN ALEJANDRO RIQUELME RIVAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "15-09-1985",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "11.958.724-7",
+    "nombre": "ELIZABETH MERCEDES ROA RODRIGUEZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "11-06-1972",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.745.364-4",
+    "nombre": "ROBERTO DEL CARMEN RODRIGUEZ MIGRIK",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "5-02-1966",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.736.351-2",
+    "nombre": "GABRIELA ALEJANDRA ROMERO ORMEÑO",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "31-05-1988",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.221.747-K",
+    "nombre": "MAURICIO ALEJANDRO ROSALES PORFLIDTT",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "19-02-1986",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.429.161-4",
+    "nombre": "LISSETTE DAIHANA SAAVEDRA SAN MARTIN",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "23-06-1992",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "15.491.043-3",
+    "nombre": "PRISCILLA SALDIAS HINOJOSA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "18-08-1982",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.076.250-9",
+    "nombre": "BRYAN ALEXIS SANDOVAL RIQUELME",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "5-10-1998",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.142.513-1",
+    "nombre": "ALEJANDRA ISIDORA SAN MARTIN DAZA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "27-10-1999",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.429.873-2",
+    "nombre": "GISELLE SAN MARTIN VEGA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "16-05-1993",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.844.954-2",
+    "nombre": "MARIA PAZ SEPULVEDA GUZMAN",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "28-03-1988",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.172.168-K",
+    "nombre": "IRMA DEL CARMEN SEPULVEDA ZAPATA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "23-05-1974",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.442.415-5",
+    "nombre": "SUSANA DEL TRANSITO SEPULVEDA ZAPATA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "11-08-1965",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "9.736.928-3",
+    "nombre": "PEDRO JULIO SOLIS VILCHES",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "28-02-1964",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "8.275.657-4",
+    "nombre": "ELOISA DEL CARMEN SUAZO VILLEGAS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "17-04-1956",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "6.539.540-1",
+    "nombre": "URBANA DEL CARMEN TAPIA VASQUEZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "24-08-1950",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.414.428-8",
+    "nombre": "NINNETH JAZMÍN URIBE AVILÉS",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "23-07-1996",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.399.761-2",
+    "nombre": "MARIA JOSE VALDERRAMA AROCA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "18-09-2024",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.374.247-5",
+    "nombre": "YASNA ANDREA VEGA BAEZA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "10-03-1997",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "14.613.384-3",
+    "nombre": "MARIA ANDREA VENEGAS NORAMBUENA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "8-10-1980",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "16.735.817-9",
+    "nombre": "MARGARITA ISABEL VERGARA JARA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "4-04-1988",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.430.970-K",
+    "nombre": "DIEGO SEBASTIAN VIDAL MORA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "26-05-1993",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "10.706.636-5",
+    "nombre": "CAROLA PRISCILA VILLALOBOS FERRADA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "1-07-1981",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.198.902-3",
+    "nombre": "FABIAN ANDRE YAUPI VILLARREAL",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "1-06-1996",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "18.216.942-0",
+    "nombre": "EVELYN ROCIO ZAPATA MUÑOZ",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "24-07-1992",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "19.072.234-1",
+    "nombre": "MARIA MONSERRAT ARAVENA MARTINEZ",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "10-07-1995",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "17.371.043-7",
+    "nombre": "CAROLINA ALEJANDRA MARTINEZ SANHUEZA",
+    "tipo": "ASISTENTE",
+    "fecha_nacimiento": "15-11-1989",
+    "estado": "ACTIVO"
+  },
+  {
+    "rut": "20.990.498-5",
+    "nombre": "JOAQUIN ALEJANDRO FIGUEROA FUENTEALBA",
+    "tipo": "DOCENTE",
+    "fecha_nacimiento": "3-03-2002",
+    "estado": "ACTIVO"
+  }
+]

@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Hoy{% endblock %}
+{% block heading %}Cumpleaños de hoy{% endblock %}
+{% block content %}
+<section class="stats">
+  <article><small>Alumnos</small><b>{{ stats.alumnos }}</b></article>
+  <article><small>Colaboradores</small><b>{{ stats.colaboradores }}</b></article>
+  <article><small>En calendario</small><b>{{ stats.alumnos_cal + stats.colabs_cal }}</b></article>
+  <article><small>Hoy</small><b>{{ payload.alumnos|length + payload.colaboradores|length }}</b></article>
+</section>
+
+<div class="grid-2">
+  <section class="card">
+    <h2>Colaboradores de hoy</h2>
+    <p class="muted">Docentes y asistentes de la educación.</p>
+    {% if payload.colaboradores %}
+    <ul class="people">
+      {% for p in payload.colaboradores %}
+      <li>
+        <span class="badge">{{ p.tipo }}</span>
+        <div>
+          <strong>{{ p.nombre }}</strong>
+          <small>Cumple {{ p.edad }} años · nació el {{ p.fecha }}</small>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">Hoy no hay colaboradores de cumpleaños.</p>
+    {% endif %}
+  </section>
+  <section class="card">
+    <h2>Alumnos de hoy</h2>
+    <p class="muted">Con curso, para el saludo en la jornada.</p>
+    {% if payload.alumnos %}
+    <ul class="people">
+      {% for p in payload.alumnos %}
+      <li>
+        <span class="badge alumno">{{ p.curso }}</span>
+        <div>
+          <strong>{{ p.nombre }}</strong>
+          <small>Cumple {{ p.edad }} años · nació el {{ p.fecha }}</small>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">Hoy no hay alumnos de cumpleaños.</p>
+    {% endif %}
+  </section>
+</div>
+
+<section class="card">
+  <h2>Próximos 14 días</h2>
+  {% if proximos %}
+  <table>
+    <thead><tr><th>Fecha</th><th>Nombre</th><th>Detalle</th><th>Faltan</th></tr></thead>
+    <tbody>
+      {% for p in proximos %}
+      <tr>
+        <td>{{ p.fecha }}</td>
+        <td>{{ p.nombre }}</td>
+        <td>{{ p.detalle }}</td>
+        <td>{% if p.dias == 1 %}Mañana{% else %}{{ p.dias }} días{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="empty">No hay cumpleaños en los próximos 14 días.</p>
+  {% endif %}
+</section>
+
+<section class="actions-row">
+  <a class="btn" href="/calendario">Agregar o quitar de Calendar</a>
+  <a class="btn ghost" href="/avisos">Ver aviso de correo</a>
+  <a class="btn ghost" href="/api/exportar/alumnos.xlsx">Excel alumnos (ordenado)</a>
+  <a class="btn ghost" href="/api/exportar/colaboradores.xlsx">Excel colaboradores</a>
+</section>
+{% endblock %}
