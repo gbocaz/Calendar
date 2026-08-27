@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Cumpleaños{% endblock %} · Mary Ward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@380;500;650&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="crest">MW</span>
+      <div>
+        <strong>Mary Ward</strong>
+        <small>Cumpleaños</small>
+      </div>
+    </div>
+    <nav>
+      <a href="/" class="{% if page=='inicio' %}active{% endif %}">Inicio</a>
+      <a href="/alumnos" class="{% if page=='alumnos' %}active{% endif %}">Alumnos</a>
+      <a href="/colaboradores" class="{% if page=='colaboradores' %}active{% endif %}">Colaboradores</a>
+      <a href="/calendario" class="{% if page=='calendario' %}active{% endif %}">Google Calendar</a>
+      <a href="/avisos" class="{% if page=='avisos' %}active{% endif %}">Aviso diario</a>
+      <a href="/importar" class="{% if page=='importar' %}active{% endif %}">Excel / PDF</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="dot {% if google_connected %}on{% endif %}"></span>
+      Calendar {% if google_connected %}{{ google_email or "conectado" }}{% else %}local{% endif %}
+    </div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div>
+        <p class="eyebrow">{{ colegio }}</p>
+        <h1>{% block heading %}Cumpleaños{% endblock %}</h1>
+      </div>
+      <div class="today-chip">Hoy {{ hoy.strftime('%d-%m-%Y') }}</div>
+    </header>
+    {% block content %}{% endblock %}
+  </main>
+  <div id="toast" hidden></div>
+  <script src="/static/app.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

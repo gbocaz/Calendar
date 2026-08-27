@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Importar{% endblock %}
+{% block heading %}Excel y PDF{% endblock %}
+{% block content %}
+<section class="grid-2">
+  <article class="card">
+    <h2>Alumnos</h2>
+    <p class="muted">Acepta el PDF de cumpleaños o un Excel con columnas Nombre, Curso y Fecha nacimiento. El Excel de salida queda ordenado por mes y día.</p>
+    <div class="actions-row wrap">
+      <a class="btn ghost" href="/api/plantilla/alumnos.xlsx">Plantilla Excel</a>
+      <a class="btn ghost" href="/api/exportar/alumnos.xlsx">Descargar listado actual</a>
+    </div>
+    <form class="upload" data-kind="alumnos">
+      <input type="file" name="archivo" accept=".xlsx,.xls,.pdf" required />
+      <label class="check"><input type="checkbox" name="reemplazar" /> Reemplazar todos los alumnos</label>
+      <button class="btn" type="submit">Importar alumnos</button>
+      <p class="result muted"></p>
+    </form>
+  </article>
+  <article class="card">
+    <h2>Colaboradores</h2>
+    <p class="muted">Acepta el PDF del sistema de licencias (docentes y asistentes) o un Excel con RUT, Nombre, Tipo y Fecha nacimiento.</p>
+    <div class="actions-row wrap">
+      <a class="btn ghost" href="/api/plantilla/colaboradores.xlsx">Plantilla Excel</a>
+      <a class="btn ghost" href="/api/exportar/colaboradores.xlsx">Descargar listado actual</a>
+    </div>
+    <form class="upload" data-kind="colaboradores">
+      <input type="file" name="archivo" accept=".xlsx,.xls,.pdf" required />
+      <label class="check"><input type="checkbox" name="reemplazar" /> Reemplazar todos los colaboradores</label>
+      <button class="btn" type="submit">Importar colaboradores</button>
+      <p class="result muted"></p>
+    </form>
+  </article>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>bootImportar();</script>
+{% endblock %}

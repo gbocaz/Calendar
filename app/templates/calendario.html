@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Google Calendar{% endblock %}
+{% block heading %}Google Calendar{% endblock %}
+{% block content %}
+<section class="grid-2">
+  <article class="card">
+    <h2>Conectar un correo de Google</h2>
+    <p class="muted">Indica el Gmail cuyo Calendar debe recibir los cumpleaños. No se pide la clave en esta app.</p>
+    {% if google_connected %}
+      <p>Cuenta autorizada ahora: <strong>{{ google_email or "conectada" }}</strong></p>
+    {% endif %}
+    <form class="upload" method="post" action="/api/calendario/cuenta">
+      <label>Correo de Google a conectar
+        <input name="cuenta" type="email" value="{{ cuenta_google }}" placeholder="gbocaz@gmail.com" required />
+      </label>
+      <div class="actions-row wrap">
+        <button class="btn" type="submit">Guardar correo</button>
+        {% if google_ready %}
+        <button class="btn ghost" type="submit" formaction="/oauth/google" formmethod="get">Conectar esa cuenta</button>
+        {% endif %}
+        <a class="btn ghost" href="{{ calendar_url }}" target="_blank" rel="noopener">Abrir ese Calendar</a>
+      </div>
+    </form>
+    {% if google_connected %}
+      <form method="post" action="/oauth/google/salir">
+        <button class="btn ghost">Desconectar cuenta</button>
+      </form>
+    {% elif not google_ready %}
+      <p class="muted">Todavía no hay OAuth: falta <code>GOOGLE_CLIENT_ID</code> y <code>GOOGLE_CLIENT_SECRET</code> en <code>.env</code>. Cuando los pegues y reinicies el servidor, aquí aparece <strong>Conectar esa cuenta</strong> y Google valida el Gmail (sin escribir la clave en esta app).</p>
+      <ol class="steps">
+        <li>En Google Cloud activa <strong>Calendar API</strong> y <strong>Gmail API</strong>.</li>
+        <li>Pantalla de consentimiento: agrega ese Gmail en <strong>Usuarios de prueba</strong>.</li>
+        <li>Crea un cliente OAuth de tipo <strong>aplicación web</strong>.</li>
+        <li>Origen: <code>http://localhost:8000</code></li>
+        <li>URI de redirección: <code>{{ redirect_uri }}</code></li>
+        <li>Copia ID y secreto al <code>.env</code> y reinicia.</li>
+      </ol>
+      <p class="muted">Mientras tanto puedes descargar el ICS e importarlo en el Calendar de ese correo.</p>
+    {% else %}
+      <p class="muted">Al conectar, Google muestra el selector de cuentas. Los interruptores de cada persona crean o borran el evento anual en ese Calendar.</p>
+    {% endif %}
+  </article>
+  <article class="card">
+    <h2>Quién está en el calendario</h2>
+    <ul class="stats mini">
+      <li>Alumnos incluidos <b>{{ stats.alumnos_cal }}</b></li>
+      <li>Alumnos fuera <b>{{ stats.alumnos_out }}</b></li>
+      <li>Colaboradores incluidos <b>{{ stats.colabs_cal }}</b></li>
+      <li>Colaboradores fuera <b>{{ stats.colabs_out }}</b></li>
+    </ul>
+    <div class="actions-row wrap">
+      <button class="btn" data-cal="sync">Sincronizar marcados</button>
+      <button class="btn ghost" data-cal="in">Incluir a todos</button>
+      <button class="btn ghost" data-cal="out">Quitar a todos</button>
+    </div>
+  </article>
+</section>
+
+<section class="card">
+  <h2>Pasar el sistema a ese Calendar</h2>
+  <p class="muted">Descarga el archivo e impórtalo en Google Calendar de <strong>{{ cuenta_google or "el correo que guardaste" }}</strong> (Configuración → Importar y exportar). No pide clave aquí.</p>
+  <div class="actions-row wrap">
+    <a class="btn ghost" href="/api/calendario/ics?kind=todos">ICS completo</a>
+    <a class="btn ghost" href="/api/calendario/ics?kind=alumnos">ICS alumnos</a>
+    <a class="btn ghost" href="/api/calendario/ics?kind=colaboradores">ICS colaboradores</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Actividad reciente</h2>
+  {% if actividad %}
+  <ul class="log">
+    {% for a in actividad %}
+    <li><time>{{ a.created_at.strftime('%d-%m-%Y %H:%M') }}</time> {{ a.message }}</li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">Aún no hay sincronizaciones.</p>
+  {% endif %}
+</section>
+{% endblock %}
+{% block scripts %}
+<script>bootCalendario();</script>
+{% endblock %}
