@@ -22,6 +22,7 @@ from app.dates import (
 )
 from app.google_cal import (
     authorization_url,
+    connected_email,
     disconnect,
     exchange_code,
     google_ready,
@@ -44,6 +45,7 @@ from app.io_files import (
 )
 from app.mailer import (
     daily_enabled,
+    gmail_compose_url,
     lists_for,
     mail_configured,
     recipients,
@@ -119,6 +121,7 @@ def _ctx(request: Request, **extra):
         "hoy": today_chile(),
         "google_ready": google_ready(),
         "google_connected": has_token(),
+        "google_email": connected_email(),
         "mail_ready": mail_configured(),
         "cursos": CURSOS,
     }
@@ -231,6 +234,7 @@ def page_calendario(request: Request, db: Session = Depends(get_db)):
 def page_avisos(request: Request, db: Session = Depends(get_db)):
     payload = lists_for(db)
     subject, html, text = render_email(payload)
+    to_addr = recipients(db)
     return render(
         request,
         "avisos.html",
@@ -238,7 +242,8 @@ def page_avisos(request: Request, db: Session = Depends(get_db)):
         subject=subject,
         preview_html=html,
         preview_text=text,
-        destinatarios=recipients(db),
+        destinatarios=to_addr,
+        compose_url=gmail_compose_url(to_addr, subject, text),
         daily_on=daily_enabled(db),
         hora=f"{settings.daily_email_hour:02d}:{settings.daily_email_minute:02d}",
     )
@@ -462,9 +467,9 @@ def api_ics(kind: str = "todos", db: Session = Depends(get_db)):
 
 
 @app.get("/oauth/google")
-def oauth_google():
+def oauth_google(cuenta: str = ""):
     try:
-        return RedirectResponse(authorization_url())
+        return RedirectResponse(authorization_url(cuenta))
     except Exception as exc:
         raise HTTPException(400, str(exc))
 
@@ -475,10 +480,10 @@ def oauth_callback(code: str = "", error: str = ""):
         return RedirectResponse("/calendario?error=" + error)
     if not code:
         raise HTTPException(400, "No se recibió el código de Google")
-    exchange_code(code)
+    email = exchange_code(code)
     db = SessionLocal()
     try:
-        db.add(Activity(kind="oauth", message="Google Calendar conectado."))
+        db.add(Activity(kind="oauth", message=f"Cuenta Google conectada: {email or 'sin correo visible'}."))
         db.commit()
     finally:
         db.close()
@@ -511,7 +516,18 @@ def api_avisos_enviar(db: Session = Depends(get_db)):
 def api_avisos_preview(db: Session = Depends(get_db)):
     payload = lists_for(db)
     subject, html, text = render_email(payload)
-    return {"subject": subject, "html": html, "text": text, "payload": {"alumnos": payload["alumnos"], "colaboradores": payload["colaboradores"], "fecha": payload["fecha"].isoformat()}}
+    to_addr = recipients(db)
+    return {
+        "subject": subject,
+        "html": html,
+        "text": text,
+        "compose_url": gmail_compose_url(to_addr, subject, text),
+        "payload": {
+            "alumnos": payload["alumnos"],
+            "colaboradores": payload["colaboradores"],
+            "fecha": payload["fecha"].isoformat(),
+        },
+    }
 
 
 @app.get("/api/exportar/alumnos.xlsx")

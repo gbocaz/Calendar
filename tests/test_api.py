@@ -86,6 +86,25 @@ def test_preview_correo(client):
     assert "subject" in data
     assert "alumnos" in data["payload"]
     assert "colaboradores" in data["payload"]
+    assert "mail.google.com" in data["compose_url"]
+
+
+def test_enviar_sin_clave_abre_borrador(client):
+    client.post("/api/avisos/config", data={"destinatarios": "inspectoria@colegio.cl", "daily_on": "0"})
+    data = client.post("/api/avisos/enviar").json()
+    assert data["ok"] is False
+    assert "compose_url" in data
+    assert "inspectoria" in data["compose_url"]
+    page = client.get("/avisos")
+    assert page.status_code == 200
+    assert "Abrir borrador en Gmail" in page.text
+    assert "No se pide clave" in page.text
+
+
+def test_pagina_calendar_elige_cuenta(client):
+    page = client.get("/calendario")
+    assert page.status_code == 200
+    assert "Correo de Google a conectar" in page.text or "ICS" in page.text
 
 
 def test_importar_excel_alumno(client):

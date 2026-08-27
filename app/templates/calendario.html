@@ -4,22 +4,30 @@
 {% block content %}
 <section class="grid-2">
   <article class="card">
-    <h2>Conexión</h2>
+    <h2>Conectar un correo de Google</h2>
     {% if google_connected %}
-      <p>Google Calendar está conectado. Los interruptores de cada persona crean o borran el evento anual.</p>
+      <p>Calendario y envío de avisos usan esta cuenta: <strong>{{ google_email or "cuenta conectada" }}</strong></p>
+      <p class="muted">Los interruptores de cada persona crean o borran el evento anual en <em>ese</em> Calendar.</p>
       <form method="post" action="/oauth/google/salir">
         <button class="btn ghost">Desconectar cuenta</button>
       </form>
+      <p class="muted">Para usar otro Gmail, desconecta y vuelve a conectar eligiendo la cuenta.</p>
     {% elif google_ready %}
-      <p>Hay credenciales de Google, pero todavía falta autorizar la cuenta del colegio.</p>
-      <a class="btn" href="/oauth/google">Conectar Google Calendar</a>
+      <p>Elige qué correo de Google va a guardar los cumpleaños. Google te mostrará la lista de cuentas; no se pide la clave aquí.</p>
+      <form class="upload" action="/oauth/google" method="get">
+        <label>Correo de Google a conectar
+          <input name="cuenta" type="email" placeholder="gbocaz@gmail.com" />
+        </label>
+        <button class="btn" type="submit">Conectar esa cuenta</button>
+      </form>
     {% else %}
-      <p>Todavía no hay claves OAuth. Mientras tanto puedes marcar quién entra o sale y descargar un archivo <code>.ics</code> para importarlo en Google Calendar.</p>
+      <p>Aún no hay cliente OAuth en el servidor. Puedes marcar quién entra o sale y descargar un <code>.ics</code> para importarlo en el Calendar del correo que tú elijas.</p>
       <ol class="steps">
-        <li>En Google Cloud crea un proyecto y activa Calendar API.</li>
+        <li>En Google Cloud activa Calendar API y Gmail API.</li>
         <li>Crea un cliente OAuth de tipo aplicación web.</li>
         <li>URI de redirección: <code>{{ redirect_uri }}</code></li>
         <li>Copia <code>GOOGLE_CLIENT_ID</code> y <code>GOOGLE_CLIENT_SECRET</code> al archivo <code>.env</code>.</li>
+        <li>Vuelve aquí y conecta el Gmail que debe recibir los eventos.</li>
       </ol>
     {% endif %}
   </article>
@@ -40,8 +48,8 @@
 </section>
 
 <section class="card">
-  <h2>Descargar para Google Calendar</h2>
-  <p class="muted">El archivo ICS trae un evento anual por persona marcada. En Google Calendar: Configuración → Importar.</p>
+  <h2>Descargar para el Calendar que elijas</h2>
+  <p class="muted">El archivo ICS se importa en Google Calendar de cualquier correo: Configuración → Importar y exportar. No pide clave en esta app.</p>
   <div class="actions-row wrap">
     <a class="btn ghost" href="/api/calendario/ics?kind=todos">ICS completo</a>
     <a class="btn ghost" href="/api/calendario/ics?kind=alumnos">ICS alumnos</a>

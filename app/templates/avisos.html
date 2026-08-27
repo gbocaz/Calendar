@@ -4,19 +4,24 @@
 {% block content %}
 <section class="grid-2">
   <article class="card">
-    <h2>Configuración</h2>
-    <p class="muted">Cada día a las {{ hora }} (Chile) se envía el listado de colaboradores y el de alumnos con su curso.</p>
+    <h2>A quién avisar</h2>
+    <p class="muted">Escribe uno o varios correos. No se pide clave de esos destinatarios. Cada día a las {{ hora }} (Chile) sale el listado de colaboradores y el de alumnos con su curso.</p>
     <form id="form-aviso">
       <label>Destinatarios (separa con coma)
         <input name="destinatarios" value="{{ destinatarios }}" placeholder="inspectoria@colegio.cl, direccion@colegio.cl" />
       </label>
       <label class="check">
-        <input type="checkbox" name="daily_on" {% if daily_on %}checked{% endif %} /> Enviar aviso automático a las {{ hora }}
+        <input type="checkbox" name="daily_on" {% if daily_on %}checked{% endif %} /> Intentar envío automático a las {{ hora }}
       </label>
-      <p class="muted">{% if mail_ready %}Gmail está configurado.{% else %}Faltan GMAIL_ADDRESS y GMAIL_APP_PASSWORD en .env (contraseña de aplicación de Gmail).{% endif %}</p>
-      <div class="actions-row">
-        <button class="btn" type="submit">Guardar</button>
-        <button class="btn ghost" type="button" id="btn-enviar">Enviar aviso de hoy ahora</button>
+      {% if google_connected %}
+      <p class="muted">El aviso saldrá desde la cuenta conectada: <strong>{{ google_email }}</strong>.</p>
+      {% else %}
+      <p class="muted">Sin cuenta Google todavía: el botón abre un borrador en Gmail con el listado listo. Tú eliges desde qué correo enviarlo. Para envío automático, conecta un Gmail en Google Calendar.</p>
+      {% endif %}
+      <div class="actions-row wrap">
+        <button class="btn" type="submit">Guardar destinatarios</button>
+        <button class="btn ghost" type="button" id="btn-enviar">Enviar aviso de hoy</button>
+        <a class="btn ghost" id="btn-borrador" href="{{ compose_url }}" target="_blank" rel="noopener">Abrir borrador en Gmail</a>
       </div>
     </form>
   </article>

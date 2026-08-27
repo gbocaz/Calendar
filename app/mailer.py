@@ -4,6 +4,7 @@ import smtplib
 from datetime import date
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from urllib.parse import quote
 
 from sqlalchemy.orm import Session
 
@@ -13,7 +14,18 @@ from app.models import Activity, Alumno, Colaborador, Setting
 
 
 def mail_configured() -> bool:
-    return bool(settings.gmail_address and settings.gmail_app_password)
+    from app.google_cal import has_token
+
+    return has_token() or bool(settings.gmail_address and settings.gmail_app_password)
+
+
+def gmail_compose_url(to_addr: str, subject: str, text: str) -> str:
+    return (
+        "https://mail.google.com/mail/?view=cm&fs=1"
+        f"&to={quote(to_addr or '')}"
+        f"&su={quote(subject)}"
+        f"&body={quote(text[:1800])}"
+    )
 
 
 def recipients(db: Session) -> str:
@@ -153,23 +165,42 @@ def render_email(payload: dict) -> tuple[str, str, str]:
 def send_email(db: Session, payload: dict | None = None, to_override: str | None = None) -> dict:
     payload = payload or lists_for(db)
     to_addr = (to_override or recipients(db) or "").strip()
-    if not to_addr:
-        return {"ok": False, "error": "No hay destinatario configurado."}
-    if not mail_configured():
-        return {"ok": False, "error": "Faltan GMAIL_ADDRESS y GMAIL_APP_PASSWORD en .env"}
     subject, html, text = render_email(payload)
-    msg = MIMEMultipart("alternative")
-    msg["Subject"] = subject
-    msg["From"] = f"{settings.notify_name} <{settings.gmail_address}>"
-    msg["To"] = to_addr
-    msg.attach(MIMEText(text, "plain", "utf-8"))
-    msg.attach(MIMEText(html, "html", "utf-8"))
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
-        smtp.login(settings.gmail_address, settings.gmail_app_password)
-        smtp.sendmail(settings.gmail_address, [x.strip() for x in to_addr.split(",")], msg.as_string())
-    db.add(Activity(kind="email", message=f"Aviso enviado a {to_addr} ({payload['fecha']})."))
-    db.commit()
-    return {"ok": True, "to": to_addr, "subject": subject}
+    compose = gmail_compose_url(to_addr, subject, text)
+    if not to_addr:
+        return {
+            "ok": False,
+            "error": "Escribe a quién enviar (no se pide clave del destinatario).",
+            "compose_url": compose,
+            "subject": subject,
+        }
+    from app.google_cal import connected_email, has_token, send_via_gmail
+
+    if has_token():
+        sender = send_via_gmail(to_addr, subject, html, text)
+        db.add(Activity(kind="email", message=f"Aviso enviado desde {sender} a {to_addr}."))
+        db.commit()
+        return {"ok": True, "to": to_addr, "from": sender, "subject": subject, "method": "google"}
+    if settings.gmail_address and settings.gmail_app_password:
+        msg = MIMEMultipart("alternative")
+        msg["Subject"] = subject
+        msg["From"] = f"{settings.notify_name} <{settings.gmail_address}>"
+        msg["To"] = to_addr
+        msg.attach(MIMEText(text, "plain", "utf-8"))
+        msg.attach(MIMEText(html, "html", "utf-8"))
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
+            smtp.login(settings.gmail_address, settings.gmail_app_password)
+            smtp.sendmail(settings.gmail_address, [x.strip() for x in to_addr.split(",")], msg.as_string())
+        db.add(Activity(kind="email", message=f"Aviso enviado a {to_addr} ({payload['fecha']})."))
+        db.commit()
+        return {"ok": True, "to": to_addr, "subject": subject, "method": "smtp"}
+    return {
+        "ok": False,
+        "error": "Sin cuenta Google conectada. Se abre un borrador en Gmail: eliges el correo y envías, sin clave en este sistema.",
+        "compose_url": compose,
+        "subject": subject,
+        "to": to_addr,
+    }
 
 
 def maybe_send_daily(db: Session) -> dict:

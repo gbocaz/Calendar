@@ -31,34 +31,28 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 Abre [http://localhost:8000](http://localhost:8000).
 
-## Google Calendar
+## Google Calendar (cuenta que tú elijas)
 
-1. En [Google Cloud Console](https://console.cloud.google.com/) crea un proyecto y activa **Google Calendar API**.
+En **Google Calendar** escribe el Gmail que debe guardar los eventos y pulsa **Conectar esa cuenta**. Google muestra el selector de cuentas; esta app no pide la clave.
+
+Si aún no hay OAuth, descarga el `.ics` e impórtalo en el Calendar de ese mismo correo: Configuración → Importar.
+
+1. En [Google Cloud Console](https://console.cloud.google.com/) crea un proyecto y activa **Google Calendar API** y **Gmail API**.
 2. Crea un cliente OAuth de tipo **aplicación web**.
 3. URI de redirección: `http://localhost:8000/oauth/google/callback`
 4. Copia `GOOGLE_CLIENT_ID` y `GOOGLE_CLIENT_SECRET` al archivo `.env`.
-5. En la pantalla **Google Calendar** de la app pulsa **Conectar**.
 
-La app crea dos calendarios:
+La app crea dos calendarios en la cuenta conectada:
 
 - `Cumpleaños Alumnos — Mary Ward`
 - `Cumpleaños Colaboradores — Mary Ward`
 
-Cada evento se repite todos los años. Si quitas a una persona (interruptor o botón Sacar), el evento se borra.
+## Correo diario (sin clave del destinatario)
 
-Sin OAuth todavía puedes **descargar el ICS** e importarlo en Google Calendar: Configuración → Importar y exportar.
+En **Aviso diario** escribes a quién avisar. No se pide contraseña de esos correos.
 
-## Correo diario
-
-Usa Gmail con una [contraseña de aplicación](https://myaccount.google.com/apppasswords):
-
-```
-GMAIL_ADDRESS=gbocaz@gmail.com
-GMAIL_APP_PASSWORD=xxxx xxxx xxxx xxxx
-NOTIFY_EMAIL=inspectoria@colegio.cl, direccion@colegio.cl
-```
-
-En **Aviso diario** se puede guardar destinatarios, previsualizar el correo de hoy y enviarlo al momento.
+- Con Google conectado, el aviso sale **desde esa cuenta**.
+- Sin conectar, **Abrir borrador en Gmail** arma el mensaje para que lo envíes tú desde el correo que elijas.
 
 ## Pruebas
 

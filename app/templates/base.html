@@ -28,7 +28,7 @@
     </nav>
     <div class="sidebar-foot">
       <span class="dot {% if google_connected %}on{% endif %}"></span>
-      Calendar {% if google_connected %}conectado{% else %}local{% endif %}
+      Calendar {% if google_connected %}{{ google_email or "conectado" }}{% else %}local{% endif %}
     </div>
   </aside>
   <main class="main">

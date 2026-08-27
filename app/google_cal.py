@@ -13,7 +13,12 @@ from app.config import settings
 from app.icsutil import event_body
 from app.models import Activity, Alumno, Colaborador, Setting
 
-SCOPES = ["https://www.googleapis.com/auth/calendar"]
+SCOPES = [
+    "https://www.googleapis.com/auth/calendar",
+    "https://www.googleapis.com/auth/gmail.send",
+    "https://www.googleapis.com/auth/userinfo.email",
+    "openid",
+]
 CAL_ALUMNOS = "Cumpleaños Alumnos — Mary Ward"
 CAL_COLABS = "Cumpleaños Colaboradores — Mary Ward"
 
@@ -42,40 +47,93 @@ def _client_config() -> dict:
     }
 
 
-def authorization_url() -> str:
+def authorization_url(login_hint: str = "") -> str:
     if not google_ready():
         raise GoogleNotConfigured("Faltan GOOGLE_CLIENT_ID y GOOGLE_CLIENT_SECRET")
     flow = Flow.from_client_config(_client_config(), scopes=SCOPES)
     flow.redirect_uri = settings.google_redirect_uri
-    url, _state = flow.authorization_url(
-        access_type="offline",
-        include_granted_scopes="true",
-        prompt="consent",
-    )
+    kwargs = {
+        "access_type": "offline",
+        "include_granted_scopes": "true",
+        "prompt": "select_account consent",
+    }
+    if login_hint.strip():
+        kwargs["login_hint"] = login_hint.strip()
+    url, _state = flow.authorization_url(**kwargs)
     return url
 
 
-def exchange_code(code: str) -> None:
+def exchange_code(code: str) -> str:
     flow = Flow.from_client_config(_client_config(), scopes=SCOPES)
     flow.redirect_uri = settings.google_redirect_uri
     flow.fetch_token(code=code)
-    _save_creds(flow.credentials)
+    creds = flow.credentials
+    email = ""
+    try:
+        oauth = build("oauth2", "v2", credentials=creds, cache_discovery=False)
+        email = oauth.userinfo().get().execute().get("email") or ""
+    except Exception:
+        email = ""
+    _save_creds(creds, email)
+    return email
 
 
-def _save_creds(creds: Credentials) -> None:
+def _save_creds(creds: Credentials, email: str = "") -> None:
     settings.google_token_path.parent.mkdir(parents=True, exist_ok=True)
-    settings.google_token_path.write_text(creds.to_json(), encoding="utf-8")
+    payload = json.loads(creds.to_json())
+    if email:
+        payload["account_email"] = email
+    elif settings.google_token_path.exists():
+        try:
+            old = json.loads(settings.google_token_path.read_text(encoding="utf-8"))
+            payload["account_email"] = old.get("account_email", "")
+        except Exception:
+            pass
+    settings.google_token_path.write_text(json.dumps(payload), encoding="utf-8")
 
 
 def load_creds() -> Credentials | None:
     path: Path = settings.google_token_path
     if not path.exists():
         return None
-    creds = Credentials.from_authorized_user_info(json.loads(path.read_text()), SCOPES)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    creds = Credentials.from_authorized_user_info(data, SCOPES)
     if creds and creds.expired and creds.refresh_token:
         creds.refresh(Request())
-        _save_creds(creds)
+        _save_creds(creds, data.get("account_email", ""))
     return creds
+
+
+def connected_email() -> str:
+    path = settings.google_token_path
+    if not path.exists():
+        return ""
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("account_email") or ""
+    except Exception:
+        return ""
+
+
+def send_via_gmail(to_addr: str, subject: str, html: str, text: str) -> str:
+    """Send from the connected Google account. Returns the from-address."""
+    import base64
+    from email.mime.multipart import MIMEMultipart
+    from email.mime.text import MIMEText
+
+    creds = load_creds()
+    if not creds:
+        raise GoogleNotConfigured("No hay cuenta de Google conectada")
+    sender = connected_email() or "me"
+    msg = MIMEMultipart("alternative")
+    msg["Subject"] = subject
+    msg["From"] = sender
+    msg["To"] = to_addr
+    msg.attach(MIMEText(text, "plain", "utf-8"))
+    msg.attach(MIMEText(html, "html", "utf-8"))
+    raw = base64.urlsafe_b64encode(msg.as_bytes()).decode()
+    service = build("gmail", "v1", credentials=creds, cache_discovery=False)
+    service.users().messages().send(userId="me", body={"raw": raw}).execute()
+    return sender
 
 
 def disconnect() -> None:

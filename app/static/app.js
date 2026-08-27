@@ -155,8 +155,19 @@ function bootAvisos() {
   });
   document.getElementById("btn-enviar").addEventListener("click", async () => {
     try {
+      await api("/api/avisos/config", { method: "POST", body: formBody({
+        destinatarios: form.destinatarios.value,
+        daily_on: form.daily_on.checked ? "1" : "0",
+      }) });
       const data = await api("/api/avisos/enviar", { method: "POST" });
-      toast(data.error || `Enviado a ${data.to}`);
+      if (data.compose_url && !data.ok) {
+        window.open(data.compose_url, "_blank");
+        toast("Se abrió un borrador en Gmail. Elige el correo y envía, sin clave aquí.");
+      } else if (data.ok) {
+        toast(`Enviado a ${data.to}` + (data.from ? ` desde ${data.from}` : ""));
+      } else {
+        toast(data.error || "No se pudo enviar");
+      }
     } catch (err) { toast(err.message); }
   });
 }
