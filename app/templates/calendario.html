@@ -26,7 +26,16 @@
         <button class="btn ghost">Desconectar cuenta</button>
       </form>
     {% elif not google_ready %}
-      <p class="muted">Mientras no esté OAuth, descarga el ICS e impórtalo en el Calendar de ese correo: Configuración → Importar. Si más adelante hay cliente OAuth, el botón Conectar pide permiso a Google (sin escribir la clave aquí).</p>
+      <p class="muted">Todavía no hay OAuth: falta <code>GOOGLE_CLIENT_ID</code> y <code>GOOGLE_CLIENT_SECRET</code> en <code>.env</code>. Cuando los pegues y reinicies el servidor, aquí aparece <strong>Conectar esa cuenta</strong> y Google valida el Gmail (sin escribir la clave en esta app).</p>
+      <ol class="steps">
+        <li>En Google Cloud activa <strong>Calendar API</strong> y <strong>Gmail API</strong>.</li>
+        <li>Pantalla de consentimiento: agrega ese Gmail en <strong>Usuarios de prueba</strong>.</li>
+        <li>Crea un cliente OAuth de tipo <strong>aplicación web</strong>.</li>
+        <li>Origen: <code>http://localhost:8000</code></li>
+        <li>URI de redirección: <code>{{ redirect_uri }}</code></li>
+        <li>Copia ID y secreto al <code>.env</code> y reinicia.</li>
+      </ol>
+      <p class="muted">Mientras tanto puedes descargar el ICS e importarlo en el Calendar de ese correo.</p>
     {% else %}
       <p class="muted">Al conectar, Google muestra el selector de cuentas. Los interruptores de cada persona crean o borran el evento anual en ese Calendar.</p>
     {% endif %}

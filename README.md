@@ -31,21 +31,83 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 Abre [http://localhost:8000](http://localhost:8000).
 
-## Google Calendar (cuenta que tú elijas)
+## Cómo activar OAuth (validar una cuenta de Google)
 
-En **Google Calendar** escribe el Gmail que debe guardar los eventos y pulsa **Conectar esa cuenta**. Google muestra el selector de cuentas; esta app no pide la clave.
+Hace falta un **cliente OAuth** en Google Cloud. La app no pide la clave del Gmail: Google muestra su propia pantalla y tú eliges la cuenta.
 
-Si aún no hay OAuth, descarga el `.ics` e impórtalo en el Calendar de ese mismo correo: Configuración → Importar.
+### 1. Proyecto y APIs
 
-1. En [Google Cloud Console](https://console.cloud.google.com/) crea un proyecto y activa **Google Calendar API** y **Gmail API**.
-2. Crea un cliente OAuth de tipo **aplicación web**.
-3. URI de redirección: `http://localhost:8000/oauth/google/callback`
-4. Copia `GOOGLE_CLIENT_ID` y `GOOGLE_CLIENT_SECRET` al archivo `.env`.
+1. Entra a [Google Cloud Console](https://console.cloud.google.com/) con el Gmail que va a administrar esto (puede ser `gbocaz@gmail.com`).
+2. Crea un proyecto, por ejemplo `Mary Ward Cumpleaños`.
+3. En **APIs y servicios → Biblioteca** activa:
+   - **Google Calendar API**
+   - **Gmail API**
 
-La app crea dos calendarios en la cuenta conectada:
+### 2. Pantalla de consentimiento
 
-- `Cumpleaños Alumnos — Mary Ward`
-- `Cumpleaños Colaboradores — Mary Ward`
+1. **APIs y servicios → Pantalla de consentimiento de OAuth**.
+2. Tipo de usuario: **Externo** (con una cuenta @gmail.com es lo habitual).
+3. Completa nombre de la app, correo de asistencia y de desarrollador.
+4. En **Ámbitos** no hace falta agregar nada a mano; la app pide calendario, enviar correo y ver el email.
+5. En **Usuarios de prueba** agrega **el Gmail que quieres validar** (el del Calendar del colegio). Sin este paso Google bloquea el acceso mientras la app está en modo prueba.
+6. Guarda. No hace falta publicarla: con usuarios de prueba basta.
+
+### 3. Credenciales OAuth (aplicación web)
+
+1. **APIs y servicios → Credenciales → Crear credenciales → ID de cliente de OAuth**.
+2. Tipo: **Aplicación web**.
+3. Nombre: `Cumpleaños Mary Ward`.
+4. **Orígenes de JavaScript autorizados:**
+   - `http://localhost:8000`
+5. **URIs de redirección autorizados:**
+   - `http://localhost:8000/oauth/google/callback`
+6. Crear. Copia el **ID de cliente** y el **secreto de cliente**.
+
+Si más adelante publicas la app en otro dominio, agrega también ese origen y  
+`https://TU-DOMINIO/oauth/google/callback`.
+
+### 4. Pegar las claves en la app
+
+En la carpeta del proyecto:
+
+```bash
+cp .env.example .env
+```
+
+Edita `.env`:
+
+```
+GOOGLE_CLIENT_ID=el-id-que-copiaste.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=el-secreto-que-copiaste
+GOOGLE_REDIRECT_URI=http://localhost:8000/oauth/google/callback
+```
+
+Reinicia el servidor:
+
+```bash
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+```
+
+Tiene que ser el puerto **8000**, porque coincide con la URI de redirección.
+
+### 5. Validar la cuenta
+
+1. Abre http://localhost:8000/calendario
+2. Escribe el Gmail a conectar (el mismo que pusiste como usuario de prueba).
+3. Pulsa **Conectar esa cuenta** (el botón aparece cuando `.env` tiene el ID y el secreto).
+4. Google muestra el selector de cuentas: elige esa, acepta calendario y Gmail.
+5. Vuelves a la app y debe verse **Cuenta autorizada ahora: ese@gmail.com**.
+
+A partir de ahí, **Sincronizar marcados** crea los calendarios `Cumpleaños Alumnos — Mary Ward` y `Cumpleaños Colaboradores — Mary Ward` **dentro de esa cuenta**.
+
+### Si Google muestra un error
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| *Error 400: redirect_uri_mismatch* | La URI tiene que ser exactamente `http://localhost:8000/oauth/google/callback` |
+| *Access blocked* / *La app no está verificada* | Agrega ese Gmail en **Usuarios de prueba** y entra con esa misma cuenta |
+| No aparece **Conectar esa cuenta** | Falta `.env` o no reiniciaste el servidor |
+| *This app is blocked* | Revisa que Calendar API y Gmail API estén habilitadas en el mismo proyecto |
 
 ## Correo diario (sin clave del destinatario)
 
