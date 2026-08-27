@@ -22,12 +22,15 @@ from app.dates import (
 )
 from app.google_cal import (
     authorization_url,
+    calendar_open_url,
     connected_email,
     disconnect,
     exchange_code,
     google_ready,
     has_token,
+    preferred_account,
     remove_all_from_google,
+    set_preferred_account,
     sync_alumno,
     sync_all,
     sync_colaborador,
@@ -220,6 +223,7 @@ def page_calendario(request: Request, db: Session = Depends(get_db)):
         "colabs_out": db.query(Colaborador).filter(Colaborador.en_calendario.is_(False)).count(),
     }
     actividad = db.query(Activity).order_by(Activity.created_at.desc()).limit(12).all()
+    cuenta = preferred_account(db)
     return render(
         request,
         "calendario.html",
@@ -227,6 +231,8 @@ def page_calendario(request: Request, db: Session = Depends(get_db)):
         stats=stats,
         actividad=actividad,
         redirect_uri=settings.google_redirect_uri,
+        cuenta_google=cuenta,
+        calendar_url=calendar_open_url(cuenta),
     )
 
 
@@ -436,6 +442,14 @@ def api_unsync(db: Session = Depends(get_db)):
     return remove_all_from_google(db)
 
 
+@app.post("/api/calendario/cuenta")
+def api_guardar_cuenta(cuenta: str = Form(""), db: Session = Depends(get_db)):
+    set_preferred_account(db, cuenta)
+    db.add(Activity(kind="oauth", message=f"Correo de Calendar guardado: {cuenta.strip() or 'ninguno'}."))
+    db.commit()
+    return RedirectResponse("/calendario", status_code=303)
+
+
 @app.post("/api/calendario/marcar-todos")
 def api_mark_all(kind: str = Form("todos"), enabled: str = Form("true"), db: Session = Depends(get_db)):
     on = _flag(enabled)
@@ -483,6 +497,8 @@ def oauth_callback(code: str = "", error: str = ""):
     email = exchange_code(code)
     db = SessionLocal()
     try:
+        if email:
+            set_preferred_account(db, email)
         db.add(Activity(kind="oauth", message=f"Cuenta Google conectada: {email or 'sin correo visible'}."))
         db.commit()
     finally:

@@ -104,7 +104,15 @@ def test_enviar_sin_clave_abre_borrador(client):
 def test_pagina_calendar_elige_cuenta(client):
     page = client.get("/calendario")
     assert page.status_code == 200
-    assert "Correo de Google a conectar" in page.text or "ICS" in page.text
+    assert "Correo de Google a conectar" in page.text
+    saved = client.post(
+        "/api/calendario/cuenta",
+        data={"cuenta": "gbocaz@gmail.com"},
+        follow_redirects=True,
+    )
+    assert saved.status_code == 200
+    assert "gbocaz@gmail.com" in saved.text
+    assert "Pasar el sistema a ese Calendar" in saved.text
 
 
 def test_importar_excel_alumno(client):

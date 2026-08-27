@@ -170,6 +170,18 @@ function bootAvisos() {
       }
     } catch (err) { toast(err.message); }
   });
+  const borrador = document.getElementById("btn-borrador");
+  if (borrador) {
+    borrador.addEventListener("click", async (ev) => {
+      ev.preventDefault();
+      await api("/api/avisos/config", { method: "POST", body: formBody({
+        destinatarios: form.destinatarios.value,
+        daily_on: form.daily_on.checked ? "1" : "0",
+      }) });
+      const data = await api("/api/avisos/preview");
+      window.open(data.compose_url, "_blank");
+    });
+  }
 }
 
 function bootImportar() {

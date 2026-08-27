@@ -5,30 +5,30 @@
 <section class="grid-2">
   <article class="card">
     <h2>Conectar un correo de Google</h2>
+    <p class="muted">Indica el Gmail cuyo Calendar debe recibir los cumpleaños. No se pide la clave en esta app.</p>
     {% if google_connected %}
-      <p>Calendario y envío de avisos usan esta cuenta: <strong>{{ google_email or "cuenta conectada" }}</strong></p>
-      <p class="muted">Los interruptores de cada persona crean o borran el evento anual en <em>ese</em> Calendar.</p>
+      <p>Cuenta autorizada ahora: <strong>{{ google_email or "conectada" }}</strong></p>
+    {% endif %}
+    <form class="upload" method="post" action="/api/calendario/cuenta">
+      <label>Correo de Google a conectar
+        <input name="cuenta" type="email" value="{{ cuenta_google }}" placeholder="gbocaz@gmail.com" required />
+      </label>
+      <div class="actions-row wrap">
+        <button class="btn" type="submit">Guardar correo</button>
+        {% if google_ready %}
+        <button class="btn ghost" type="submit" formaction="/oauth/google" formmethod="get">Conectar esa cuenta</button>
+        {% endif %}
+        <a class="btn ghost" href="{{ calendar_url }}" target="_blank" rel="noopener">Abrir ese Calendar</a>
+      </div>
+    </form>
+    {% if google_connected %}
       <form method="post" action="/oauth/google/salir">
         <button class="btn ghost">Desconectar cuenta</button>
       </form>
-      <p class="muted">Para usar otro Gmail, desconecta y vuelve a conectar eligiendo la cuenta.</p>
-    {% elif google_ready %}
-      <p>Elige qué correo de Google va a guardar los cumpleaños. Google te mostrará la lista de cuentas; no se pide la clave aquí.</p>
-      <form class="upload" action="/oauth/google" method="get">
-        <label>Correo de Google a conectar
-          <input name="cuenta" type="email" placeholder="gbocaz@gmail.com" />
-        </label>
-        <button class="btn" type="submit">Conectar esa cuenta</button>
-      </form>
+    {% elif not google_ready %}
+      <p class="muted">Mientras no esté OAuth, descarga el ICS e impórtalo en el Calendar de ese correo: Configuración → Importar. Si más adelante hay cliente OAuth, el botón Conectar pide permiso a Google (sin escribir la clave aquí).</p>
     {% else %}
-      <p>Aún no hay cliente OAuth en el servidor. Puedes marcar quién entra o sale y descargar un <code>.ics</code> para importarlo en el Calendar del correo que tú elijas.</p>
-      <ol class="steps">
-        <li>En Google Cloud activa Calendar API y Gmail API.</li>
-        <li>Crea un cliente OAuth de tipo aplicación web.</li>
-        <li>URI de redirección: <code>{{ redirect_uri }}</code></li>
-        <li>Copia <code>GOOGLE_CLIENT_ID</code> y <code>GOOGLE_CLIENT_SECRET</code> al archivo <code>.env</code>.</li>
-        <li>Vuelve aquí y conecta el Gmail que debe recibir los eventos.</li>
-      </ol>
+      <p class="muted">Al conectar, Google muestra el selector de cuentas. Los interruptores de cada persona crean o borran el evento anual en ese Calendar.</p>
     {% endif %}
   </article>
   <article class="card">
@@ -48,8 +48,8 @@
 </section>
 
 <section class="card">
-  <h2>Descargar para el Calendar que elijas</h2>
-  <p class="muted">El archivo ICS se importa en Google Calendar de cualquier correo: Configuración → Importar y exportar. No pide clave en esta app.</p>
+  <h2>Pasar el sistema a ese Calendar</h2>
+  <p class="muted">Descarga el archivo e impórtalo en Google Calendar de <strong>{{ cuenta_google or "el correo que guardaste" }}</strong> (Configuración → Importar y exportar). No pide clave aquí.</p>
   <div class="actions-row wrap">
     <a class="btn ghost" href="/api/calendario/ics?kind=todos">ICS completo</a>
     <a class="btn ghost" href="/api/calendario/ics?kind=alumnos">ICS alumnos</a>

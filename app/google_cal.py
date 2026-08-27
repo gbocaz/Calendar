@@ -114,6 +114,28 @@ def connected_email() -> str:
         return ""
 
 
+def preferred_account(db: Session) -> str:
+    row = db.get(Setting, "google_cuenta")
+    saved = (row.value if row else "").strip()
+    return saved or connected_email()
+
+
+def set_preferred_account(db: Session, value: str) -> None:
+    value = (value or "").strip()
+    row = db.get(Setting, "google_cuenta")
+    if row:
+        row.value = value
+    else:
+        db.add(Setting(key="google_cuenta", value=value))
+    db.commit()
+
+
+def calendar_open_url(email: str) -> str:
+    if not email:
+        return "https://calendar.google.com/calendar/u/0/r"
+    return f"https://calendar.google.com/calendar/u/{email}/r"
+
+
 def send_via_gmail(to_addr: str, subject: str, html: str, text: str) -> str:
     """Send from the connected Google account. Returns the from-address."""
     import base64
